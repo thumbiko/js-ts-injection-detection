@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "ts-taint-prototype",
+          "version": "0.1.0-stage2",
+          "rules": [
+            {
+              "id": "taint/xss",
+              "shortDescription": {
+                "text": "Tainted data reaches an HTML sink (XSS)"
+              }
+            },
+            {
+              "id": "taint/sqli",
+              "shortDescription": {
+                "text": "Tainted data reaches a SQL sink (SQLi)"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "taint/sqli",
+          "level": "error",
+          "message": {
+            "text": "tainted value in SQL text passed to models.sequelize.query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "../ext/juice-shop/routes/login.ts"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "taint/sqli",
+          "level": "error",
+          "message": {
+            "text": "tainted value in SQL text passed to models.sequelize.query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "../ext/juice-shop/routes/search.ts"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "taint/xss",
+          "level": "error",
+          "message": {
+            "text": "res.send receives a tainted argument"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "../ext/juice-shop/routes/userProfile.ts"
+                },
+                "region": {
+                  "startLine": 101
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

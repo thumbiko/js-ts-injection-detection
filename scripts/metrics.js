@@ -1,10 +1,15 @@
 'use strict';
 // Per-file metrics. A file counts as predicted-positive for a class if the tool reports that class in it.
 // Ground truth: label 1 and class matches. This is file-level, one sample = one decision.
+// Rule-to-class mapping (fixed before scoring; report it in the methodology).
+// A finding counts as XSS or SQLi only if its rule id or message matches these terms.
+const XSS_TERMS = ['xss', 'cross-site', 'cross site', 'no-unsanitized', 'innerhtml', 'outerhtml',
+  'document.write', 'dangerouslysetinnerhtml', 'bypasssecuritytrust'];
+const SQL_TERMS = ['sql'];
 function classify(ruleId, text = '') {
   const s = `${ruleId} ${text}`.toLowerCase();
-  if (s.includes('xss') || s.includes('cross-site') || s.includes('cross site')) return 'xss';
-  if (s.includes('sql')) return 'sqli';
+  if (XSS_TERMS.some((t) => s.includes(t))) return 'xss';
+  if (SQL_TERMS.some((t) => s.includes(t))) return 'sqli';
   return null;
 }
 

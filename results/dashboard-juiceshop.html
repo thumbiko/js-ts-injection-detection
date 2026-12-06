@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Taint analysis results</title>
+<style>
+body{font:14px/1.5 system-ui,sans-serif;margin:24px;color:#1d2433;background:#f7f8fa}
+h1{font-size:20px;margin:0}h2{font-size:16px;margin:28px 0 8px}.sub{color:#5b6475;margin:4px 0 0}
+table{border-collapse:collapse;background:#fff;width:100%;font-size:13px}
+th,td{border:1px solid #e1e4ea;padding:5px 8px;text-align:left}th{background:#eef1f6}
+.mono{font-family:ui-monospace,monospace;font-size:12px}
+.tp{background:#d9f2e3}.tn{color:#8a93a3}.fp{background:#fde2c8}.fn{background:#f8d0d0;font-weight:600}
+.bar{position:relative;background:#eef1f6;height:18px;min-width:140px}.bar span{display:block;height:100%;background:#3d6fd8}
+.bar em{position:absolute;right:6px;top:0;font-style:normal;font-size:12px}
+.note{background:#fff8e1;border:1px solid #f1d98a;padding:8px 12px;margin-top:12px}
+.legend span{display:inline-block;padding:1px 8px;margin-right:6px}
+</style></head><body>
+<h1>Static taint analysis: XSS and SQLi detection results</h1>
+<p class="sub"><b>Dataset:</b> OWASP Juice Shop (real application)</p>
+<p class="sub">Generated 2026-12-06T02:19:50.982Z from 8 SARIF file(s) and 217 labelled samples. Read-only view.</p>
+<div class="note">File-level scoring: one sample = one decision per class. Labels were fixed before tools were run.</div>
+<h2>1. Metrics per tool</h2>
+<table><tr><th>Tool / run</th><th>Class</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Precision</th><th>Recall</th><th>F1</th></tr><tr><td>juiceshop-eslint</td><td>XSS</td><td>0</td><td>1</td><td>7</td><td>209</td>
+<td>0.000</td><td>0.000</td><td><div class="bar"><span style="width:0.0%"></span><em>0.000</em></div></td></tr><tr><td>juiceshop-eslint</td><td>SQLI</td><td>0</td><td>0</td><td>2</td><td>215</td>
+<td>0.000</td><td>0.000</td><td><div class="bar"><span style="width:0.0%"></span><em>0.000</em></div></td></tr><tr><td>juiceshop-prototype-angular-stage1</td><td>XSS</td><td>1</td><td>0</td><td>6</td><td>210</td>
+<td>1.000</td><td>0.143</td><td><div class="bar"><span style="width:25.0%"></span><em>0.250</em></div></td></tr><tr><td>juiceshop-prototype-angular-stage1</td><td>SQLI</td><td>2</td><td>0</td><td>0</td><td>215</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr><tr><td>juiceshop-prototype-angular-stage2</td><td>XSS</td><td>2</td><td>0</td><td>5</td><td>210</td>
+<td>1.000</td><td>0.286</td><td><div class="bar"><span style="width:44.4%"></span><em>0.444</em></div></td></tr><tr><td>juiceshop-prototype-angular-stage2</td><td>SQLI</td><td>2</td><td>0</td><td>0</td><td>215</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr><tr><td>juiceshop-prototype-angular-stage3</td><td>XSS</td><td>3</td><td>1</td><td>4</td><td>209</td>
+<td>0.750</td><td>0.429</td><td><div class="bar"><span style="width:54.5%"></span><em>0.545</em></div></td></tr><tr><td>juiceshop-prototype-angular-stage3</td><td>SQLI</td><td>2</td><td>0</td><td>0</td><td>215</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr><tr><td>juiceshop-prototype-stage1</td><td>XSS</td><td>0</td><td>0</td><td>7</td><td>210</td>
+<td>0.000</td><td>0.000</td><td><div class="bar"><span style="width:0.0%"></span><em>0.000</em></div></td></tr><tr><td>juiceshop-prototype-stage1</td><td>SQLI</td><td>2</td><td>0</td><td>0</td><td>215</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr><tr><td>juiceshop-prototype-stage2</td><td>XSS</td><td>1</td><td>0</td><td>6</td><td>210</td>
+<td>1.000</td><td>0.143</td><td><div class="bar"><span style="width:25.0%"></span><em>0.250</em></div></td></tr><tr><td>juiceshop-prototype-stage2</td><td>SQLI</td><td>2</td><td>0</td><td>0</td><td>215</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr><tr><td>juiceshop-prototype-stage3</td><td>XSS</td><td>1</td><td>1</td><td>6</td><td>209</td>
+<td>0.500</td><td>0.143</td><td><div class="bar"><span style="width:22.2%"></span><em>0.222</em></div></td></tr><tr><td>juiceshop-prototype-stage3</td><td>SQLI</td><td>2</td><td>0</td><td>0</td><td>215</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr><tr><td>juiceshop-semgrep</td><td>XSS</td><td>5</td><td>1</td><td>2</td><td>209</td>
+<td>0.833</td><td>0.714</td><td><div class="bar"><span style="width:76.9%"></span><em>0.769</em></div></td></tr><tr><td>juiceshop-semgrep</td><td>SQLI</td><td>2</td><td>0</td><td>0</td><td>215</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr></table>
+<h2>2. Per-sample results (use for error analysis)</h2>
+<p class="sub">Showing 12 of 217 files: all labelled positives plus any file a tool flagged. Every other file is a true negative for every tool.</p>
+<p class="legend"><span class="tp">TP caught</span><span class="fn">FN missed</span><span class="fp">FP false alarm</span><span class="tn">TN</span></p>
+<table><tr><th>ID</th><th>File</th><th>Class</th><th>Label</th><th>Flow type</th><th title="ESLint 9.39.5">juiceshop-eslint</th><th title="ts-taint-prototype 0.1.0-stage1">juiceshop-prototype-angular-stage1</th><th title="ts-taint-prototype 0.1.0-stage2">juiceshop-prototype-angular-stage2</th><th title="ts-taint-prototype 0.1.0-stage3">juiceshop-prototype-angular-stage3</th><th title="ts-taint-prototype 0.1.0-stage1">juiceshop-prototype-stage1</th><th title="ts-taint-prototype 0.1.0-stage2">juiceshop-prototype-stage2</th><th title="ts-taint-prototype 0.1.0-stage3">juiceshop-prototype-stage3</th><th title="Semgrep OSS">juiceshop-semgrep</th></tr><tr><td>J051</td><td class="mono">juice-shop/frontend/src/app/about/about.component.ts</td><td>XSS</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr><tr><td>J056</td><td class="mono">juice-shop/frontend/src/app/administration/administration.component.ts</td><td>XSS</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr><tr><td>J080</td><td class="mono">juice-shop/frontend/src/app/data-export/data-export.component.ts</td><td>NONE</td>
+<td>safe</td><td>real-app</td><td class="fp">FP</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>J088</td><td class="mono">juice-shop/frontend/src/app/last-login-ip/last-login-ip.component.ts</td><td>XSS</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr><tr><td>J138</td><td class="mono">juice-shop/frontend/src/app/search-result/search-result.component.ts</td><td>XSS</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td></tr><tr><td>J144</td><td class="mono">juice-shop/frontend/src/app/track-result/track-result.component.ts</td><td>XSS</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr><tr><td>J185</td><td class="mono">juice-shop/routes/login.ts</td><td>SQLI</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>J198</td><td class="mono">juice-shop/routes/recycles.ts</td><td>NONE</td>
+<td>safe</td><td>real-app</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="fp">FP</td><td class="tn">TN</td><td class="tn">TN</td><td class="fp">FP</td><td class="tn">TN</td></tr><tr><td>J204</td><td class="mono">juice-shop/routes/search.ts</td><td>SQLI</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>J211</td><td class="mono">juice-shop/routes/userProfile.ts</td><td>XSS</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td><td class="tp">TP</td><td class="fn">FN</td><td class="tp">TP</td><td class="tp">TP</td><td class="fn">FN</td></tr><tr><td>J212</td><td class="mono">juice-shop/routes/verify.ts</td><td>NONE</td>
+<td>safe</td><td>real-app</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td><td class="fp">FP</td></tr><tr><td>J213</td><td class="mono">juice-shop/routes/videoHandler.ts</td><td>XSS</td>
+<td>vulnerable</td><td>real-app</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr></table>
+</body></html>

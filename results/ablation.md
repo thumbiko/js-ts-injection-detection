@@ -1,4 +1,4 @@
-# Prototype ablation (generated 2026-11-27T00:34:54.053Z)
+# Prototype ablation (generated 2026-12-06T02:19:26.715Z)
 
 Toy corpus of 26 samples. Results are a sanity check of the code, NOT evidence of performance (see README.md, section "Threats to validity").
 

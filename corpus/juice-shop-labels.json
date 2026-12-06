@@ -1,0 +1,1738 @@
+[
+ {
+  "id": "J001",
+  "file": "juice-shop/frontend/src/app/Models/address-form.schema.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J002",
+  "file": "juice-shop/frontend/src/app/Models/backup.model.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J003",
+  "file": "juice-shop/frontend/src/app/Models/challenge.model.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J004",
+  "file": "juice-shop/frontend/src/app/Models/deliveryMethod.model.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J005",
+  "file": "juice-shop/frontend/src/app/Models/hint.model.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J006",
+  "file": "juice-shop/frontend/src/app/Models/product.model.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J007",
+  "file": "juice-shop/frontend/src/app/Models/review-form.schema.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J008",
+  "file": "juice-shop/frontend/src/app/Models/review.model.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J009",
+  "file": "juice-shop/frontend/src/app/Models/securityQuestion.model.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J010",
+  "file": "juice-shop/frontend/src/app/Services/address.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J011",
+  "file": "juice-shop/frontend/src/app/Services/administration.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J012",
+  "file": "juice-shop/frontend/src/app/Services/basket.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J013",
+  "file": "juice-shop/frontend/src/app/Services/captcha.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J014",
+  "file": "juice-shop/frontend/src/app/Services/challenge.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J015",
+  "file": "juice-shop/frontend/src/app/Services/chat.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J016",
+  "file": "juice-shop/frontend/src/app/Services/code-fixes.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J017",
+  "file": "juice-shop/frontend/src/app/Services/code-snippet.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J018",
+  "file": "juice-shop/frontend/src/app/Services/complaint.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J019",
+  "file": "juice-shop/frontend/src/app/Services/configuration.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J020",
+  "file": "juice-shop/frontend/src/app/Services/conversation-storage.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J021",
+  "file": "juice-shop/frontend/src/app/Services/country-mapping.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J022",
+  "file": "juice-shop/frontend/src/app/Services/ctf-system-wide-notification.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J023",
+  "file": "juice-shop/frontend/src/app/Services/data-subject.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J024",
+  "file": "juice-shop/frontend/src/app/Services/delivery.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J025",
+  "file": "juice-shop/frontend/src/app/Services/feedback.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J026",
+  "file": "juice-shop/frontend/src/app/Services/hint.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J027",
+  "file": "juice-shop/frontend/src/app/Services/image-captcha.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J028",
+  "file": "juice-shop/frontend/src/app/Services/keys.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J029",
+  "file": "juice-shop/frontend/src/app/Services/languages.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J030",
+  "file": "juice-shop/frontend/src/app/Services/local-backup.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J031",
+  "file": "juice-shop/frontend/src/app/Services/order-history.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J032",
+  "file": "juice-shop/frontend/src/app/Services/passkey.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J033",
+  "file": "juice-shop/frontend/src/app/Services/payment.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J034",
+  "file": "juice-shop/frontend/src/app/Services/photo-wall.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J035",
+  "file": "juice-shop/frontend/src/app/Services/product-review.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J036",
+  "file": "juice-shop/frontend/src/app/Services/product.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J037",
+  "file": "juice-shop/frontend/src/app/Services/quantity.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J038",
+  "file": "juice-shop/frontend/src/app/Services/recycle.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J039",
+  "file": "juice-shop/frontend/src/app/Services/request.interceptor.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J040",
+  "file": "juice-shop/frontend/src/app/Services/security-answer.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J041",
+  "file": "juice-shop/frontend/src/app/Services/security-question.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J042",
+  "file": "juice-shop/frontend/src/app/Services/snack-bar-helper.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J043",
+  "file": "juice-shop/frontend/src/app/Services/socket-io.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J044",
+  "file": "juice-shop/frontend/src/app/Services/tags.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J045",
+  "file": "juice-shop/frontend/src/app/Services/track-order.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J046",
+  "file": "juice-shop/frontend/src/app/Services/two-factor-auth-service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J047",
+  "file": "juice-shop/frontend/src/app/Services/user.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J048",
+  "file": "juice-shop/frontend/src/app/Services/vuln-lines.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J049",
+  "file": "juice-shop/frontend/src/app/Services/wallet.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J050",
+  "file": "juice-shop/frontend/src/app/Services/window-ref.service.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J051",
+  "file": "juice-shop/frontend/src/app/about/about.component.ts",
+  "class": "xss",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "persistedXssFeedback: stored feedback comment to bypassSecurityTrustHtml"
+ },
+ {
+  "id": "J052",
+  "file": "juice-shop/frontend/src/app/accounting/accounting.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J053",
+  "file": "juice-shop/frontend/src/app/address-create/address-create.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J054",
+  "file": "juice-shop/frontend/src/app/address-select/address-select.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J055",
+  "file": "juice-shop/frontend/src/app/address/address.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J056",
+  "file": "juice-shop/frontend/src/app/administration/administration.component.ts",
+  "class": "xss",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "persistedXssUser, persistedXssFeedback: stored email/comment to bypassSecurityTrustHtml"
+ },
+ {
+  "id": "J057",
+  "file": "juice-shop/frontend/src/app/app.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J058",
+  "file": "juice-shop/frontend/src/app/app.guard.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J059",
+  "file": "juice-shop/frontend/src/app/app.routing.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J060",
+  "file": "juice-shop/frontend/src/app/basket/basket.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J061",
+  "file": "juice-shop/frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J062",
+  "file": "juice-shop/frontend/src/app/challenge-status-badge/challenge-status-badge.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J063",
+  "file": "juice-shop/frontend/src/app/change-password/change-password.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J064",
+  "file": "juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J065",
+  "file": "juice-shop/frontend/src/app/chatbot/chat-input-box/chat-input-box.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J066",
+  "file": "juice-shop/frontend/src/app/chatbot/chat-welcome-page/chat-welcome-page.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J067",
+  "file": "juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J068",
+  "file": "juice-shop/frontend/src/app/chatbot/chat.model.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J069",
+  "file": "juice-shop/frontend/src/app/chatbot/chatbot.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J070",
+  "file": "juice-shop/frontend/src/app/coding-challenge-page/coding-challenge-page.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J071",
+  "file": "juice-shop/frontend/src/app/coding-challenge-page/coding-challenge.types.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J072",
+  "file": "juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/coding-challenge-find-it.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J073",
+  "file": "juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J074",
+  "file": "juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-fix-it/coding-challenge-fix-it.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J075",
+  "file": "juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-section/coding-challenge-section.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J076",
+  "file": "juice-shop/frontend/src/app/coding-challenge-page/helpers/handle-verdict.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J077",
+  "file": "juice-shop/frontend/src/app/complaint/complaint.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J078",
+  "file": "juice-shop/frontend/src/app/contact/contact.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J079",
+  "file": "juice-shop/frontend/src/app/ctf-system-wide-notification/ctf-system-wide-notification.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J080",
+  "file": "juice-shop/frontend/src/app/data-export/data-export.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J081",
+  "file": "juice-shop/frontend/src/app/delivery-method/delivery-method.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J082",
+  "file": "juice-shop/frontend/src/app/deluxe-user/deluxe-user.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J083",
+  "file": "juice-shop/frontend/src/app/error-page/error-page.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J084",
+  "file": "juice-shop/frontend/src/app/faucet/faucet.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J085",
+  "file": "juice-shop/frontend/src/app/faucet/faucet.module.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J086",
+  "file": "juice-shop/frontend/src/app/feedback-details/feedback-details.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J087",
+  "file": "juice-shop/frontend/src/app/forgot-password/forgot-password.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J088",
+  "file": "juice-shop/frontend/src/app/last-login-ip/last-login-ip.component.ts",
+  "class": "xss",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "httpHeaderXss: stored True-Client-IP header to bypassSecurityTrustHtml"
+ },
+ {
+  "id": "J089",
+  "file": "juice-shop/frontend/src/app/login/login.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J090",
+  "file": "juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J091",
+  "file": "juice-shop/frontend/src/app/manage-passkeys/passkey-providers.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J092",
+  "file": "juice-shop/frontend/src/app/mat-search-bar/abstract-value-accessor.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J093",
+  "file": "juice-shop/frontend/src/app/mat-search-bar/mat-search-bar.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J094",
+  "file": "juice-shop/frontend/src/app/navbar/navbar.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J095",
+  "file": "juice-shop/frontend/src/app/nft-unlock/nft-unlock.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J096",
+  "file": "juice-shop/frontend/src/app/oauth/oauth.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J097",
+  "file": "juice-shop/frontend/src/app/order-completion/order-completion.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J098",
+  "file": "juice-shop/frontend/src/app/order-history/order-history.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J099",
+  "file": "juice-shop/frontend/src/app/order-summary/order-summary.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J100",
+  "file": "juice-shop/frontend/src/app/password-strength-info/password-strength-info.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J101",
+  "file": "juice-shop/frontend/src/app/password-strength/password-strength.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J102",
+  "file": "juice-shop/frontend/src/app/payment-method/payment-method.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J103",
+  "file": "juice-shop/frontend/src/app/payment/payment.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J104",
+  "file": "juice-shop/frontend/src/app/photo-wall/mime-type.validator.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J105",
+  "file": "juice-shop/frontend/src/app/photo-wall/photo-wall.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J106",
+  "file": "juice-shop/frontend/src/app/privacy-policy/privacy-policy.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J107",
+  "file": "juice-shop/frontend/src/app/privacy-security/privacy-security.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J108",
+  "file": "juice-shop/frontend/src/app/product-details/product-details.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J109",
+  "file": "juice-shop/frontend/src/app/product-image/product-image.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J110",
+  "file": "juice-shop/frontend/src/app/product-review-edit/product-review-edit.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J111",
+  "file": "juice-shop/frontend/src/app/product/product.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J112",
+  "file": "juice-shop/frontend/src/app/purchase-basket/purchase-basket.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J113",
+  "file": "juice-shop/frontend/src/app/qr-code/qr-code.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J114",
+  "file": "juice-shop/frontend/src/app/recycle/recycle.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J115",
+  "file": "juice-shop/frontend/src/app/register/register.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J116",
+  "file": "juice-shop/frontend/src/app/roles.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J117",
+  "file": "juice-shop/frontend/src/app/saved-address/saved-address.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J118",
+  "file": "juice-shop/frontend/src/app/saved-payment-methods/saved-payment-methods.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J119",
+  "file": "juice-shop/frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J120",
+  "file": "juice-shop/frontend/src/app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J121",
+  "file": "juice-shop/frontend/src/app/score-board/components/coding-challenge-progress-score-card/coding-challenge-progress-score-card.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J122",
+  "file": "juice-shop/frontend/src/app/score-board/components/difficulty-overview-score-card/difficulty-overview-score-card.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J123",
+  "file": "juice-shop/frontend/src/app/score-board/components/difficulty-stars/difficulty-stars.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J124",
+  "file": "juice-shop/frontend/src/app/score-board/components/filter-settings/components/category-filter/category-filter.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J125",
+  "file": "juice-shop/frontend/src/app/score-board/components/filter-settings/components/score-board-additional-settings-dialog/score-board-additional-settings-dialog.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J126",
+  "file": "juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J127",
+  "file": "juice-shop/frontend/src/app/score-board/components/filter-settings/pipes/difficulty-selection-summary.pipe.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J128",
+  "file": "juice-shop/frontend/src/app/score-board/components/hacking-challenge-progress-score-card/hacking-challenge-progress-score-card.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J129",
+  "file": "juice-shop/frontend/src/app/score-board/components/score-card/score-card.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J130",
+  "file": "juice-shop/frontend/src/app/score-board/components/tutorial-mode-warning/tutorial-mode-warning.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J131",
+  "file": "juice-shop/frontend/src/app/score-board/components/warning-card/warning-card.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J132",
+  "file": "juice-shop/frontend/src/app/score-board/filter-settings/FilterSetting.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J133",
+  "file": "juice-shop/frontend/src/app/score-board/filter-settings/query-params-converters.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J134",
+  "file": "juice-shop/frontend/src/app/score-board/helpers/challenge-filtering.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J135",
+  "file": "juice-shop/frontend/src/app/score-board/helpers/challenge-sorting.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J136",
+  "file": "juice-shop/frontend/src/app/score-board/score-board.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J137",
+  "file": "juice-shop/frontend/src/app/score-board/types/EnrichedChallenge.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J138",
+  "file": "juice-shop/frontend/src/app/search-result/search-result.component.ts",
+  "class": "xss",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "localXss, xssBonus (query param), restfulXss (API data) to bypassSecurityTrustHtml"
+ },
+ {
+  "id": "J139",
+  "file": "juice-shop/frontend/src/app/server-started-notification/server-started-notification.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J140",
+  "file": "juice-shop/frontend/src/app/shared/codemirror-extensions.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J141",
+  "file": "juice-shop/frontend/src/app/shared/codemirror-theme.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J142",
+  "file": "juice-shop/frontend/src/app/sidenav/sidenav.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J143",
+  "file": "juice-shop/frontend/src/app/token-sale/token-sale.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J144",
+  "file": "juice-shop/frontend/src/app/track-result/track-result.component.ts",
+  "class": "xss",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "reflectedXss: order id from query param, echoed by API, to bypassSecurityTrustHtml in subscribe callback"
+ },
+ {
+  "id": "J145",
+  "file": "juice-shop/frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J146",
+  "file": "juice-shop/frontend/src/app/two-factor-auth/two-factor-auth.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J147",
+  "file": "juice-shop/frontend/src/app/user-details/user-details.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J148",
+  "file": "juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J149",
+  "file": "juice-shop/frontend/src/app/wallet-web3/wallet-web3.module.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J150",
+  "file": "juice-shop/frontend/src/app/wallet/wallet.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J151",
+  "file": "juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J152",
+  "file": "juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.module.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J153",
+  "file": "juice-shop/frontend/src/app/welcome-banner/welcome-banner.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J154",
+  "file": "juice-shop/frontend/src/app/welcome/welcome.component.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J155",
+  "file": "juice-shop/routes/2fa.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J156",
+  "file": "juice-shop/routes/address.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J157",
+  "file": "juice-shop/routes/angular.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J158",
+  "file": "juice-shop/routes/appConfiguration.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J159",
+  "file": "juice-shop/routes/appVersion.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J160",
+  "file": "juice-shop/routes/authenticatedUsers.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J161",
+  "file": "juice-shop/routes/b2bOrder.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J162",
+  "file": "juice-shop/routes/basket.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J163",
+  "file": "juice-shop/routes/basketItems.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J164",
+  "file": "juice-shop/routes/captcha.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J165",
+  "file": "juice-shop/routes/changePassword.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J166",
+  "file": "juice-shop/routes/chat.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J167",
+  "file": "juice-shop/routes/checkKeys.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J168",
+  "file": "juice-shop/routes/continueCode.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J169",
+  "file": "juice-shop/routes/countryMapping.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J170",
+  "file": "juice-shop/routes/coupon.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J171",
+  "file": "juice-shop/routes/createProductReviews.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J172",
+  "file": "juice-shop/routes/currentUser.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J173",
+  "file": "juice-shop/routes/dataErasure.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J174",
+  "file": "juice-shop/routes/dataExport.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J175",
+  "file": "juice-shop/routes/delivery.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J176",
+  "file": "juice-shop/routes/deluxe.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J177",
+  "file": "juice-shop/routes/easterEgg.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J178",
+  "file": "juice-shop/routes/fileServer.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J179",
+  "file": "juice-shop/routes/fileUpload.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J180",
+  "file": "juice-shop/routes/imageCaptcha.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J181",
+  "file": "juice-shop/routes/keyServer.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J182",
+  "file": "juice-shop/routes/languages.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J183",
+  "file": "juice-shop/routes/likeProductReviews.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J184",
+  "file": "juice-shop/routes/logfileServer.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J185",
+  "file": "juice-shop/routes/login.ts",
+  "class": "sqli",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "loginAdmin, loginBender, loginJim, ephemeralAccountant: req.body.email in SQL template"
+ },
+ {
+  "id": "J186",
+  "file": "juice-shop/routes/memory.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J187",
+  "file": "juice-shop/routes/metrics.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J188",
+  "file": "juice-shop/routes/nftMint.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J189",
+  "file": "juice-shop/routes/order.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J190",
+  "file": "juice-shop/routes/orderHistory.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J191",
+  "file": "juice-shop/routes/passkey.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J192",
+  "file": "juice-shop/routes/payment.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J193",
+  "file": "juice-shop/routes/premiumReward.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J194",
+  "file": "juice-shop/routes/privacyPolicyProof.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J195",
+  "file": "juice-shop/routes/profileImageFileUpload.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J196",
+  "file": "juice-shop/routes/profileImageUrlUpload.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J197",
+  "file": "juice-shop/routes/quarantineServer.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J198",
+  "file": "juice-shop/routes/recycles.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J199",
+  "file": "juice-shop/routes/redirect.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J200",
+  "file": "juice-shop/routes/repeatNotification.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J201",
+  "file": "juice-shop/routes/resetPassword.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J202",
+  "file": "juice-shop/routes/restoreProgress.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J203",
+  "file": "juice-shop/routes/saveLoginIp.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J204",
+  "file": "juice-shop/routes/search.ts",
+  "class": "sqli",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "unionSqlInjection, dbSchema, christmasSpecial: req.query.q in SQL template"
+ },
+ {
+  "id": "J205",
+  "file": "juice-shop/routes/securityQuestion.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J206",
+  "file": "juice-shop/routes/showProductReviews.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J207",
+  "file": "juice-shop/routes/tags.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J208",
+  "file": "juice-shop/routes/trackOrder.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J209",
+  "file": "juice-shop/routes/updateProductReviews.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J210",
+  "file": "juice-shop/routes/updateUserProfile.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J211",
+  "file": "juice-shop/routes/userProfile.ts",
+  "class": "xss",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "usernameXss: stored username inserted into pug template, sent with res.send"
+ },
+ {
+  "id": "J212",
+  "file": "juice-shop/routes/verify.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J213",
+  "file": "juice-shop/routes/videoHandler.ts",
+  "class": "xss",
+  "label": 1,
+  "gap": "real-app",
+  "rationale": "videoXss: subtitles file content injected into page (config/file source)"
+ },
+ {
+  "id": "J214",
+  "file": "juice-shop/routes/vulnCodeFixes.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J215",
+  "file": "juice-shop/routes/vulnCodeSnippet.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J216",
+  "file": "juice-shop/routes/wallet.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ },
+ {
+  "id": "J217",
+  "file": "juice-shop/routes/web3Wallet.ts",
+  "class": "none",
+  "label": 0,
+  "gap": "real-app",
+  "rationale": "no official XSS/SQLi challenge in this file"
+ }
+]

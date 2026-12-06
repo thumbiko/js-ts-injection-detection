@@ -14,7 +14,8 @@ Student: Thumbiko Nyasulu (X25234315)
 | Semgrep | | `semgrep --version` |
 | ESLint | | `npx eslint -v` |
 | VS Code | | Help > About |
-| OWASP Juice Shop commit | | `git -C ..\juice-shop rev-parse HEAD` |
+| OWASP Juice Shop commit | bbcf2697 (pinned) | `git -C ..\juice-shop rev-parse HEAD` |
+| semgrep-rules commit | 8eb1ac1e (pinned) | `git -C ..\semgrep-rules rev-parse HEAD` |
 
 > Screenshot S1: terminal showing all version commands.
 
@@ -41,13 +42,12 @@ Student: Thumbiko Nyasulu (X25234315)
 ## 4. Running the artefact
 | Step | Command | Output |
 |---|---|---|
-| Prototype (stages 1 to 3) | `node scripts/run-all.js` | results/prototype-stage*.sarif, results/ablation.md |
-| Semgrep baseline | `powershell -ExecutionPolicy Bypass -File scripts\run-semgrep.ps1 -Config p/javascript -Target corpus` | results/semgrep-p-javascript.sarif |
-| ESLint baseline | `npx eslint -c baseline/eslint.config.mjs -f @microsoft/eslint-formatter-sarif -o results/eslint.sarif corpus` | results/eslint.sarif |
-| Score any tool | `node scripts/evaluate-sarif.js results/<file>.sarif "<name>"` | Metrics table in terminal |
-| Dashboard | `node scripts/build-dashboard.js` | results/dashboard.html (open in a browser) |
+| Semgrep baseline (both datasets) | `powershell -ExecutionPolicy Bypass -File scripts\run-semgrep.ps1` | results/semgrep.sarif, results/juiceshop-semgrep.sarif |
+| Everything else (prototype, ESLint, scoring, dashboards) | `node scripts/evaluate-all.js` | results/*.sarif, results/summary.md, both dashboards |
+| Score one SARIF file | `node scripts/evaluate-sarif.js results/<file>.sarif "<name>" [--labels corpus/juice-shop-labels.json]` | Metrics table in terminal |
+| Rebuild Juice Shop labels | `node scripts/make-juiceshop-labels.js ..\juice-shop` | corpus/juice-shop-labels.json |
 
-> Screenshots S4 to S8: one per command above, showing the command and its output.
+> Screenshots S4 to S8: Semgrep run, evaluate-all output, summary table, pilot dashboard, Juice Shop dashboard.
 
 ## 5. Adding new samples
 1. Add the file to corpus/vulnerable or corpus/safe.

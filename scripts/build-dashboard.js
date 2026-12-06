@@ -1,14 +1,20 @@
 'use strict';
 // Builds a read-only results dashboard: results/dashboard.html
 // Reads every results/*.sarif plus corpus/labels.json. No server, no dependencies.
-// Usage (from repo root): node scripts/build-dashboard.js
+// Usage (from repo root):
+//   node scripts/build-dashboard.js                                  (toy corpus, all results/*.sarif not starting with juiceshop-)
+//   node scripts/build-dashboard.js --juiceshop                      (Juice Shop labels, results/juiceshop-*.sarif)
 const fs = require('fs');
 const path = require('path');
 const { fromSarif, computeMetrics } = require('./metrics');
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const labels = JSON.parse(fs.readFileSync('corpus/labels.json', 'utf8'));
-const files = fs.readdirSync('results').filter((f) => f.endsWith('.sarif')).sort();
+const JS = process.argv.includes('--juiceshop');
+const labelsPath = JS ? 'corpus/juice-shop-labels.json' : 'corpus/labels.json';
+const outName = JS ? 'dashboard-juiceshop.html' : 'dashboard.html';
+const title = JS ? 'OWASP Juice Shop (real application)' : 'Pilot corpus (author-written samples)';
+const labels = JSON.parse(fs.readFileSync(labelsPath, 'utf8'));
+const files = fs.readdirSync('results').filter((f) => f.endsWith('.sarif') && f.startsWith('juiceshop-') === JS).sort();
 if (!files.length) { console.error('No SARIF files in results/. Run node scripts/run-all.js first.'); process.exit(1); }
 
 const tools = files.map((f) => {
@@ -29,9 +35,13 @@ const metricRows = tools.map((t) => ['xss', 'sqli'].map((c) => {
 }).join('')).join('');
 
 const header = tools.map((t) => `<th title="${esc(t.driver)}">${esc(t.name)}</th>`).join('');
-const sampleRows = labels.map((L) => {
+// For the real app, list positives and any file a tool flagged; the rest are true negatives for every tool.
+const shown = labels.filter((L) => !JS || L.label === 1 ||
+  tools.some((t) => t.findings.some((f) => f.file.endsWith(L.file))));
+const sampleRows = shown.map((L) => {
   const cells = tools.map((t) => {
-    const hit = t.findings.some((f) => f.cls === L.class && f.file.endsWith(L.file));
+    // Vulnerable file: needs a finding of its class. Safe file: any XSS/SQLi finding is a false alarm.
+    const hit = t.findings.some((f) => f.file.endsWith(L.file) && (L.label === 0 || f.cls === L.class));
     const truth = L.label === 1;
     const cls = hit && truth ? 'tp' : hit ? 'fp' : truth ? 'fn' : 'tn';
     return `<td class="${cls}">${cls.toUpperCase()}</td>`;
@@ -54,13 +64,15 @@ th,td{border:1px solid #e1e4ea;padding:5px 8px;text-align:left}th{background:#ee
 .legend span{display:inline-block;padding:1px 8px;margin-right:6px}
 </style></head><body>
 <h1>Static taint analysis: XSS and SQLi detection results</h1>
+<p class="sub"><b>Dataset:</b> ${esc(title)}</p>
 <p class="sub">Generated ${esc(new Date().toISOString())} from ${files.length} SARIF file(s) and ${labels.length} labelled samples. Read-only view.</p>
 <div class="note">File-level scoring: one sample = one decision per class. Labels were fixed before tools were run.</div>
 <h2>1. Metrics per tool</h2>
 <table><tr><th>Tool / run</th><th>Class</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Precision</th><th>Recall</th><th>F1</th></tr>${metricRows}</table>
 <h2>2. Per-sample results (use for error analysis)</h2>
+${JS ? `<p class="sub">Showing ${shown.length} of ${labels.length} files: all labelled positives plus any file a tool flagged. Every other file is a true negative for every tool.</p>` : ''}
 <p class="legend"><span class="tp">TP caught</span><span class="fn">FN missed</span><span class="fp">FP false alarm</span><span class="tn">TN</span></p>
 <table><tr><th>ID</th><th>File</th><th>Class</th><th>Label</th><th>Flow type</th>${header}</tr>${sampleRows}</table>
 </body></html>`;
-fs.writeFileSync(path.join('results', 'dashboard.html'), html);
-console.log(`Wrote results/dashboard.html (${tools.length} runs: ${tools.map((t) => t.name).join(', ')})`);
+fs.writeFileSync(path.join('results', outName), html);
+console.log(`Wrote results/${outName} (${tools.length} runs: ${tools.map((t) => t.name).join(', ')})`);

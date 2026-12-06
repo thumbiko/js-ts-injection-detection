@@ -1,0 +1,411 @@
+{
+  "version": "2.1.0",
+  "$schema": "http://json.schemastore.org/sarif-2.1.0-rtm.5",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "ESLint",
+          "informationUri": "https://eslint.org",
+          "rules": [
+            {
+              "id": "no-unsanitized/property",
+              "helpUri": "https://github.com/mozilla/eslint-plugin-no-unsanitized/tree/master/docs/rules/property.md",
+              "properties": {
+                "category": "possible-errors"
+              },
+              "shortDescription": {
+                "text": "ESLint rule to disallow unsanitized property assignment"
+              }
+            },
+            {
+              "id": "no-unsanitized/method",
+              "helpUri": "https://github.com/mozilla/eslint-plugin-no-unsanitized/tree/master/docs/rules/method.md",
+              "properties": {
+                "category": "possible-errors"
+              },
+              "shortDescription": {
+                "text": "ESLint rule to disallow unsanitized method calls"
+              }
+            }
+          ],
+          "version": "9.39.5"
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_constant_concat.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_param_array.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_parameterised.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_parseint.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_tainted_console.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_async_static.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_dompurify.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_jsx_static.tsx"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_literal_innerhtml.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_local_fn_literal.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_textcontent.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_then_callback_textcontent.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_then_textcontent.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_unrelated_taint.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_await_concat.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_local_helper.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_sync_concat.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_template_literal.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_then_callback.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_await_helper.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_document_write.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_jsx_component.tsx"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_local_function.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_sync_direct.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_sync_template.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_then_callback.ts"
+          }
+        }
+      ],
+      "results": [
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_async_static.ts",
+                  "index": 5
+                },
+                "region": {
+                  "startLine": 4,
+                  "startColumn": 3,
+                  "endLine": 4,
+                  "endColumn": 19
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_dompurify.ts",
+                  "index": 6
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 2,
+                  "endColumn": 49
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML (Variable 's' declared as function parameter, which is considered unsafe. 'FunctionDeclaration' at 2:0)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_local_fn_literal.ts",
+                  "index": 9
+                },
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 3,
+                  "endLine": 3,
+                  "endColumn": 19
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_unrelated_taint.ts",
+                  "index": 13
+                },
+                "region": {
+                  "startLine": 4,
+                  "startColumn": 1,
+                  "endLine": 4,
+                  "endColumn": 17
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_await_helper.ts",
+                  "index": 19
+                },
+                "region": {
+                  "startLine": 4,
+                  "startColumn": 3,
+                  "endLine": 4,
+                  "endColumn": 22
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe call to document.write for argument 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_document_write.ts",
+                  "index": 20
+                },
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 2,
+                  "endColumn": 32
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/method",
+          "ruleIndex": 1
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML (Variable 's' declared as function parameter, which is considered unsafe. 'FunctionDeclaration' at 2:0)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_local_function.ts",
+                  "index": 22
+                },
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 3,
+                  "endLine": 3,
+                  "endColumn": 19
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_sync_direct.ts",
+                  "index": 23
+                },
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 1,
+                  "endLine": 3,
+                  "endColumn": 29
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_sync_template.ts",
+                  "index": 24
+                },
+                "region": {
+                  "startLine": 4,
+                  "startColumn": 1,
+                  "endLine": 4,
+                  "endColumn": 20
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe assignment to innerHTML (Variable 'r' declared as function parameter, which is considered unsafe. 'ArrowFunctionExpression' at 2:26)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_then_callback.ts",
+                  "index": 25
+                },
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 3,
+                  "endLine": 3,
+                  "endColumn": 19
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/property",
+          "ruleIndex": 0
+        }
+      ]
+    }
+  ]
+}

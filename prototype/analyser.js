@@ -19,6 +19,10 @@ const HTML_SINK_PROPS = new Set(['innerHTML', 'outerHTML']);
 // SQL sinks (SQLi): the first argument is the SQL text
 const SQL_METHODS = new Set(['query', 'execute', 'raw']);
 const MAX_DEPTH = 4;
+// Optional framework model (enabled with { angular: true }). Added AFTER the first Juice Shop run
+// showed zero frontend findings: report it as a separate configuration, not as the baseline prototype.
+const ANGULAR_SOURCES = ['route.snapshot.queryParams', 'route.snapshot.params', 'route.snapshot.fragment'];
+const ANGULAR_HTML_SINKS = new Set(['bypassSecurityTrustHtml', 'bypassSecurityTrustScript']);
 
 function isFnLike(n) {
   return Node.isFunctionDeclaration(n) || Node.isArrowFunction(n) ||
@@ -49,7 +53,12 @@ function isTainted(node, env, ctx) {
   if (Node.isPropertyAccessExpression(node)) {
     const text = node.getText();
     if (SOURCES.some((s) => text === s || text.startsWith(s + '.'))) return true;
+    if (ctx.angular && ANGULAR_SOURCES.some((s) => text.includes(s))) return true;
+    if (env.has(text)) return true; // tainted object property, e.g. this.orderId
     return isTainted(node.getExpression(), env, ctx);
+  }
+  if (Node.isElementAccessExpression(node)) {
+    return env.has(node.getText()) || isTainted(node.getExpression(), env, ctx); // e.g. results.data[0]
   }
   if (Node.isTemplateExpression(node)) {
     return node.getTemplateSpans().some((s) => isTainted(s.getExpression(), env, ctx));
@@ -103,6 +112,10 @@ function checkSinks(n, env, ctx) {
     const args = n.getArguments();
     const isHtmlCall = HTML_SINK_CALLS.has(callee.getText()) ||
       (Node.isPropertyAccessExpression(callee) && callee.getName() === 'insertAdjacentHTML');
+    if (ctx.angular && Node.isPropertyAccessExpression(callee) && ANGULAR_HTML_SINKS.has(callee.getName()) &&
+        args.some((a) => isTainted(a, env, ctx))) {
+      report(ctx, n, 'taint/xss', `${callee.getName()} receives a tainted argument`);
+    }
     if (isHtmlCall && args.some((a) => isTainted(a, env, ctx))) {
       report(ctx, n, 'taint/xss', `${callee.getText()} receives a tainted argument`);
     }
@@ -169,7 +182,8 @@ function scan(root, env, ctx, depth) {
       if (init && isTainted(init, local, ctx)) bindingNames(n.getNameNode()).forEach((x) => local.add(x));
     }
     if (Node.isBinaryExpression(n) && n.getOperatorToken().getKind() === SyntaxKind.EqualsToken &&
-        Node.isIdentifier(n.getLeft()) && isTainted(n.getRight(), local, ctx)) {
+        (Node.isIdentifier(n.getLeft()) || Node.isPropertyAccessExpression(n.getLeft())) &&
+        isTainted(n.getRight(), local, ctx)) {
       local.add(n.getLeft().getText());
     }
     if (ctx.stage >= 3) {
@@ -179,8 +193,8 @@ function scan(root, env, ctx, depth) {
   });
 }
 
-function analyseFile(sf, stage) {
-  const ctx = { stage, file: sf.getFilePath(), findings: new Map(), funcs: new Map(), seen: new Set() };
+function analyseFile(sf, stage, opts = {}) {
+  const ctx = { stage, angular: Boolean(opts.angular), file: sf.getFilePath(), findings: new Map(), funcs: new Map(), seen: new Set() };
   sf.forEachDescendant((n) => {
     if (Node.isFunctionDeclaration(n) && n.getName()) ctx.funcs.set(n.getName(), n);
     if (Node.isVariableDeclaration(n) && n.getInitializer() && isFnLike(n.getInitializer())) {
@@ -202,14 +216,14 @@ function collectFiles(dir) {
 }
 
 // Returns findings with repo-relative, forward-slash file paths.
-function runAnalysis(dir, stage) {
+function runAnalysis(dir, stage, opts = {}) {
   const project = new Project({ skipAddingFilesFromTsConfig: true,
     compilerOptions: { allowJs: true, jsx: ts.JsxEmit.Preserve } });
   const findings = [];
   for (const file of collectFiles(dir)) {
     const sf = project.addSourceFileAtPath(file);
     const rel = path.relative(process.cwd(), file).split(path.sep).join('/');
-    for (const f of analyseFile(sf, stage)) findings.push({ ...f, file: rel });
+    for (const f of analyseFile(sf, stage, opts)) findings.push({ ...f, file: rel });
   }
   return findings;
 }

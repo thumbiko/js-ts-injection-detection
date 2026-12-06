@@ -1,0 +1,4438 @@
+{
+  "version": "2.1.0",
+  "$schema": "http://json.schemastore.org/sarif-2.1.0-rtm.5",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "ESLint",
+          "informationUri": "https://eslint.org",
+          "rules": [
+            {
+              "id": "security/detect-object-injection",
+              "helpUri": "https://github.com/eslint-community/eslint-plugin-security/blob/main/docs/rules/detect-object-injection.md",
+              "properties": {
+                "category": "Possible Security Vulnerability"
+              },
+              "shortDescription": {
+                "text": "Detects \"variable[key]\" as a left- or right-hand assignment operand."
+              }
+            },
+            {
+              "id": "no-unsanitized/method",
+              "helpUri": "https://github.com/mozilla/eslint-plugin-no-unsanitized/tree/master/docs/rules/method.md",
+              "properties": {
+                "category": "possible-errors"
+              },
+              "shortDescription": {
+                "text": "ESLint rule to disallow unsanitized method calls"
+              }
+            },
+            {
+              "id": "security/detect-eval-with-expression",
+              "helpUri": "https://github.com/eslint-community/eslint-plugin-security/blob/main/docs/rules/detect-eval-with-expression.md",
+              "properties": {
+                "category": "Possible Security Vulnerability"
+              },
+              "shortDescription": {
+                "text": "Detects \"eval(variable)\" which can allow an attacker to run arbitrary code inside your process."
+              }
+            },
+            {
+              "id": "security/detect-possible-timing-attacks",
+              "helpUri": "https://github.com/eslint-community/eslint-plugin-security/blob/main/docs/rules/detect-possible-timing-attacks.md",
+              "properties": {
+                "category": "Possible Security Vulnerability"
+              },
+              "shortDescription": {
+                "text": "Detects insecure comparisons (`==`, `!=`, `!==` and `===`), which check input sequentially."
+              }
+            },
+            {
+              "id": "security/detect-non-literal-fs-filename",
+              "helpUri": "https://github.com/eslint-community/eslint-plugin-security/blob/main/docs/rules/detect-non-literal-fs-filename.md",
+              "properties": {
+                "category": "Possible Security Vulnerability"
+              },
+              "shortDescription": {
+                "text": "Detects variable in filename argument of \"fs\" calls, which might allow an attacker to access anything on your system."
+              }
+            }
+          ],
+          "version": "9.39.5"
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/address-form.schema.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/backup.model.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/challenge.model.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/deliveryMethod.model.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/hint.model.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/product.model.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/review-form.schema.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/review.model.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/securityQuestion.model.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/address.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/address.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/administration.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/administration.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/basket.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/basket.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/captcha.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/captcha.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/challenge.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/challenge.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/chat.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/chat.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/code-fixes.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/code-fixes.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/code-snippet.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/code-snippet.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/complaint.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/complaint.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/configuration.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/configuration.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/conversation-storage.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/conversation-storage.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/country-mapping.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/country-mapping.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/ctf-system-wide-notification.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/ctf-system-wide-notification.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/data-subject.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/data-subject.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/delivery.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/delivery.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/feedback.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/feedback.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/hint.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/hints.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/image-captcha.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/image-captcha.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/keys.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/keys.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/languages.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/languages.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/local-backup.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/local-backup.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/order-history.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/order-history.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/passkey.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/passkey.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/payment.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/payment.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/photo-wall.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/photo-wall.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/product-review.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/product-review.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/product.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/product.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/quantity.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/quantity.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/recycle.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/recycle.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/request.interceptor.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/security-answer.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/security-answer.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/security-question.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/security-question.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/snack-bar-helper.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/snack-bar-helper.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/socket-io.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/socket-io.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/tags.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/tags.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/track-order.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/track-order.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/two-factor-auth-service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/two-factor-auth-service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/user.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/user.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/vuln-lines.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/vuln-lines.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/wallet.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/wallet.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/window-ref.service.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/window-ref.service.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/accounting/accounting.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/accounting/accounting.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address-create/address-create.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address-create/address-create.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address-select/address-select.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address-select/address-select.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address/address.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address/address.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/administration/administration.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/administration/administration.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.guard.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.guard.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.routing.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/basket/basket.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/basket/basket.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/challenge-status-badge/challenge-status-badge.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/challenge-status-badge/challenge-status-badge.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/change-password/change-password.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/change-password/change-password.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-input-box/chat-input-box.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-input-box/chat-input-box.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-page/chat-welcome-page.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat.model.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chatbot.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chatbot.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge-page.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge-page.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge.types.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/coding-challenge-find-it.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/coding-challenge-find-it.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-fix-it/coding-challenge-fix-it.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-fix-it/coding-challenge-fix-it.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-section/coding-challenge-section.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-section/coding-challenge-section.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/helpers/handle-verdict.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/helpers/handle-verdict.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/complaint/complaint.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/complaint/complaint.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/contact/contact.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/contact/contact.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/ctf-system-wide-notification/ctf-system-wide-notification.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/ctf-system-wide-notification/ctf-system-wide-notification.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/data-export/data-export.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/data-export/data-export.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/delivery-method/delivery-method.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/delivery-method/delivery-method.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/deluxe-user/deluxe-user.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/deluxe-user/deluxe-user.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/error-page/error-page.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/error-page/error-page.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/faucet/faucet.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/faucet/faucet.module.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/feedback-details/feedback-details.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/feedback-details/feedback-details.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/forgot-password/forgot-password.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/forgot-password/forgot-password.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/last-login-ip/last-login-ip.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/last-login-ip/last-login-ip.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/login/login.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/login/login.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/manage-passkeys/passkey-providers.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/mat-search-bar/abstract-value-accessor.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/mat-search-bar/mat-search-bar.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/mat-search-bar/mat-search-bar.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/navbar/navbar.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/navbar/navbar.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/nft-unlock/nft-unlock.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/nft-unlock/nft-unlock.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/oauth/oauth.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/oauth/oauth.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-completion/order-completion.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-completion/order-completion.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-history/order-history.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-history/order-history.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-summary/order-summary.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-summary/order-summary.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/password-strength-info/password-strength-info.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/password-strength-info/password-strength-info.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/password-strength/password-strength.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/password-strength/password-strength.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment/payment.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment/payment.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/photo-wall/mime-type.validator.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/photo-wall/mime-type.validator.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/photo-wall/photo-wall.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/photo-wall/photo-wall.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/privacy-policy/privacy-policy.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/privacy-policy/privacy-policy.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/privacy-security/privacy-security.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/privacy-security/privacy-security.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-details/product-details.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-details/product-details.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-image/product-image.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-image/product-image.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-review-edit/product-review-edit.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-review-edit/product-review-edit.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/purchase-basket/purchase-basket.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/purchase-basket/purchase-basket.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/qr-code/qr-code.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/qr-code/qr-code.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/recycle/recycle.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/recycle/recycle.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/register/register.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/register/register.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/roles.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/saved-address/saved-address.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/saved-address/saved-address.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/saved-payment-methods/saved-payment-methods.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/saved-payment-methods/saved-payment-methods.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/challenge-card/challenge-card.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/coding-challenge-progress-score-card/coding-challenge-progress-score-card.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/coding-challenge-progress-score-card/coding-challenge-progress-score-card.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/difficulty-overview-score-card/difficulty-overview-score-card.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/difficulty-overview-score-card/difficulty-overview-score-card.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/difficulty-stars/difficulty-stars.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/components/category-filter/category-filter.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/components/category-filter/category-filter.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/components/score-board-additional-settings-dialog/score-board-additional-settings-dialog.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/components/score-board-additional-settings-dialog/score-board-additional-settings-dialog.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/pipes/difficulty-selection-summary.pipe.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/pipes/difficulty-selection-summary.pipe.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/hacking-challenge-progress-score-card/hacking-challenge-progress-score-card.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/hacking-challenge-progress-score-card/hacking-challenge-progress-score-card.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/score-card/score-card.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/score-card/score-card.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/tutorial-mode-warning/tutorial-mode-warning.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/tutorial-mode-warning/tutorial-mode-warning.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/warning-card/warning-card.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/filter-settings/FilterSetting.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/filter-settings/query-params-converters.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/filter-settings/query-params-coverter.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/helpers/challenge-filtering.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/helpers/challenge-filtering.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/helpers/challenge-sorting.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/helpers/challenge-sorting.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/score-board.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/score-board.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/types/EnrichedChallenge.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/server-started-notification/server-started-notification.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/server-started-notification/server-started-notification.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/shared/codemirror-extensions.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/shared/codemirror-extensions.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/shared/codemirror-theme.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/sidenav/sidenav.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/token-sale/token-sale.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/token-sale/token-sale.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/track-result/track-result.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/track-result/track-result.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/two-factor-auth/two-factor-auth.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/two-factor-auth/two-factor-auth.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/user-details/user-details.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/user-details/user-details.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.module.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet/wallet.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet/wallet.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.module.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/welcome-banner/welcome-banner.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/welcome-banner/welcome-banner.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/welcome/welcome.component.spec.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/welcome/welcome.component.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/2fa.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/address.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/angular.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/appConfiguration.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/appVersion.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/authenticatedUsers.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/b2bOrder.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/basket.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/captcha.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/changePassword.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/chat.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/checkKeys.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/continueCode.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/countryMapping.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/coupon.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/createProductReviews.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/currentUser.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/dataErasure.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/dataExport.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/delivery.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/deluxe.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/easterEgg.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/fileServer.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/fileUpload.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/imageCaptcha.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/keyServer.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/likeProductReviews.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/logfileServer.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/login.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/memory.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/metrics.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/nftMint.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/order.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/orderHistory.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/passkey.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/payment.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/premiumReward.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/privacyPolicyProof.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/profileImageFileUpload.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/profileImageUrlUpload.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/quarantineServer.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/recycles.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/redirect.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/repeatNotification.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/restoreProgress.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/saveLoginIp.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/search.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/securityQuestion.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/showProductReviews.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/tags.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/trackOrder.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/updateProductReviews.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/updateUserProfile.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/userProfile.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/verify.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeSnippet.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/wallet.ts"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///home/claude/ext/juice-shop/routes/web3Wallet.ts"
+          }
+        }
+      ],
+      "results": [
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/conversation-storage.service.ts",
+                  "index": 30
+                },
+                "region": {
+                  "startLine": 40,
+                  "startColumn": 7,
+                  "endLine": 40,
+                  "endColumn": 17
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "index": 91
+                },
+                "region": {
+                  "startLine": 117,
+                  "startColumn": 11,
+                  "endLine": 117,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "index": 91
+                },
+                "region": {
+                  "startLine": 118,
+                  "startColumn": 13,
+                  "endLine": 118,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "index": 91
+                },
+                "region": {
+                  "startLine": 119,
+                  "startColumn": 58,
+                  "endLine": 119,
+                  "endColumn": 70
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "index": 91
+                },
+                "region": {
+                  "startLine": 120,
+                  "startColumn": 11,
+                  "endLine": 120,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "index": 91
+                },
+                "region": {
+                  "startLine": 121,
+                  "startColumn": 13,
+                  "endLine": 121,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "index": 91
+                },
+                "region": {
+                  "startLine": 126,
+                  "startColumn": 19,
+                  "endLine": 126,
+                  "endColumn": 31
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Definition for rule '@typescript-eslint/no-unused-vars' was not found."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.routing.ts",
+                  "index": 106
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 6,
+                  "endColumn": 55
+                }
+              }
+            }
+          ],
+          "ruleId": "@typescript-eslint/no-unused-vars"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/change-password/change-password.component.spec.ts",
+                  "index": 113
+                },
+                "region": {
+                  "startLine": 36,
+                  "startColumn": 10,
+                  "endLine": 36,
+                  "endColumn": 73
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Variable Assigned to Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 126,
+                  "startColumn": 21,
+                  "endLine": 126,
+                  "endColumn": 43
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 146,
+                  "startColumn": 9,
+                  "endLine": 146,
+                  "endColumn": 47
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 163,
+                  "startColumn": 21,
+                  "endLine": 163,
+                  "endColumn": 43
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 200,
+                  "startColumn": 11,
+                  "endLine": 200,
+                  "endColumn": 34
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 213,
+                  "startColumn": 11,
+                  "endLine": 213,
+                  "endColumn": 34
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 214,
+                  "startColumn": 16,
+                  "endLine": 214,
+                  "endColumn": 39
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 215,
+                  "startColumn": 22,
+                  "endLine": 215,
+                  "endColumn": 45
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 223,
+                  "startColumn": 11,
+                  "endLine": 223,
+                  "endColumn": 34
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 224,
+                  "startColumn": 16,
+                  "endLine": 224,
+                  "endColumn": 39
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "index": 116
+                },
+                "region": {
+                  "startLine": 225,
+                  "startColumn": 30,
+                  "endLine": 225,
+                  "endColumn": 53
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts",
+                  "index": 121
+                },
+                "region": {
+                  "startLine": 61,
+                  "startColumn": 49,
+                  "endLine": 61,
+                  "endColumn": 64
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts",
+                  "index": 121
+                },
+                "region": {
+                  "startLine": 61,
+                  "startColumn": 73,
+                  "endLine": 61,
+                  "endColumn": 88
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
+                  "index": 131
+                },
+                "region": {
+                  "startLine": 12,
+                  "startColumn": 9,
+                  "endLine": 12,
+                  "endColumn": 17
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
+                  "index": 131
+                },
+                "region": {
+                  "startLine": 13,
+                  "startColumn": 13,
+                  "endLine": 13,
+                  "endColumn": 21
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
+                  "index": 131
+                },
+                "region": {
+                  "startLine": 16,
+                  "startColumn": 15,
+                  "endLine": 16,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Unsafe call to window.open('', '_blank', 'width=500')?.document.write for argument 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/data-export/data-export.component.ts",
+                  "index": 145
+                },
+                "region": {
+                  "startLine": 72,
+                  "startColumn": 9,
+                  "endLine": 72,
+                  "endColumn": 78
+                }
+              }
+            }
+          ],
+          "ruleId": "no-unsanitized/method",
+          "ruleIndex": 1
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Definition for rule '@typescript-eslint/no-unused-vars' was not found."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/faucet/faucet.component.ts",
+                  "index": 152
+                },
+                "region": {
+                  "startLine": 26,
+                  "startColumn": 1,
+                  "endLine": 26,
+                  "endColumn": 62
+                }
+              }
+            }
+          ],
+          "ruleId": "@typescript-eslint/no-unused-vars"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.ts",
+                  "index": 163
+                },
+                "region": {
+                  "startLine": 35,
+                  "startColumn": 12,
+                  "endLine": 35,
+                  "endColumn": 36
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/oauth/oauth.component.ts",
+                  "index": 173
+                },
+                "region": {
+                  "startLine": 77,
+                  "startColumn": 7,
+                  "endLine": 77,
+                  "endColumn": 18
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Definition for rule '@typescript-eslint/prefer-for-of' was not found."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.ts",
+                  "index": 203
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 6,
+                  "endColumn": 54
+                }
+              }
+            }
+          ],
+          "ruleId": "@typescript-eslint/prefer-for-of"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.ts",
+                  "index": 203
+                },
+                "region": {
+                  "startLine": 107,
+                  "startColumn": 15,
+                  "endLine": 107,
+                  "endColumn": 34
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.ts",
+                  "index": 203
+                },
+                "region": {
+                  "startLine": 110,
+                  "startColumn": 20,
+                  "endLine": 110,
+                  "endColumn": 39
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts",
+                  "index": 231
+                },
+                "region": {
+                  "startLine": 60,
+                  "startColumn": 11,
+                  "endLine": 60,
+                  "endColumn": 35
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts",
+                  "index": 231
+                },
+                "region": {
+                  "startLine": 88,
+                  "startColumn": 25,
+                  "endLine": 88,
+                  "endColumn": 49
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Definition for rule '@typescript-eslint/prefer-for-of' was not found."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.ts",
+                  "index": 252
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 6,
+                  "endColumn": 54
+                }
+              }
+            }
+          ],
+          "ruleId": "@typescript-eslint/prefer-for-of"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.ts",
+                  "index": 252
+                },
+                "region": {
+                  "startLine": 113,
+                  "startColumn": 7,
+                  "endLine": 113,
+                  "endColumn": 19
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.ts",
+                  "index": 252
+                },
+                "region": {
+                  "startLine": 113,
+                  "startColumn": 73,
+                  "endLine": 113,
+                  "endColumn": 85
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts",
+                  "index": 258
+                },
+                "region": {
+                  "startLine": 259,
+                  "startColumn": 59,
+                  "endLine": 259,
+                  "endColumn": 74
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts",
+                  "index": 258
+                },
+                "region": {
+                  "startLine": 268,
+                  "startColumn": 59,
+                  "endLine": 268,
+                  "endColumn": 74
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Definition for rule '@typescript-eslint/no-unused-vars' was not found."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
+                  "index": 270
+                },
+                "region": {
+                  "startLine": 23,
+                  "startColumn": 1,
+                  "endLine": 23,
+                  "endColumn": 62
+                }
+              }
+            }
+          ],
+          "ruleId": "@typescript-eslint/no-unused-vars"
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Definition for rule '@typescript-eslint/no-unused-vars' was not found."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
+                  "index": 270
+                },
+                "region": {
+                  "startLine": 71,
+                  "startColumn": 7,
+                  "endLine": 71,
+                  "endColumn": 68
+                }
+              }
+            }
+          ],
+          "ruleId": "@typescript-eslint/no-unused-vars"
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Definition for rule '@typescript-eslint/no-unused-vars' was not found."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
+                  "index": 270
+                },
+                "region": {
+                  "startLine": 89,
+                  "startColumn": 7,
+                  "endLine": 89,
+                  "endColumn": 68
+                }
+              }
+            }
+          ],
+          "ruleId": "@typescript-eslint/no-unused-vars"
+        },
+        {
+          "level": "error",
+          "message": {
+            "text": "Definition for rule '@typescript-eslint/no-unused-vars' was not found."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "index": 274
+                },
+                "region": {
+                  "startLine": 26,
+                  "startColumn": 1,
+                  "endLine": 26,
+                  "endColumn": 62
+                }
+              }
+            }
+          ],
+          "ruleId": "@typescript-eslint/no-unused-vars"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Variable Assigned to Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "index": 274
+                },
+                "region": {
+                  "startLine": 150,
+                  "startColumn": 32,
+                  "endLine": 150,
+                  "endColumn": 76
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "index": 274
+                },
+                "region": {
+                  "startLine": 232,
+                  "startColumn": 31,
+                  "endLine": 232,
+                  "endColumn": 49
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "index": 274
+                },
+                "region": {
+                  "startLine": 262,
+                  "startColumn": 13,
+                  "endLine": 262,
+                  "endColumn": 42
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "index": 274
+                },
+                "region": {
+                  "startLine": 277,
+                  "startColumn": 11,
+                  "endLine": 277,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/basket.ts",
+                  "index": 287
+                },
+                "region": {
+                  "startLine": 28,
+                  "startColumn": 11,
+                  "endLine": 28,
+                  "endColumn": 29
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/basket.ts",
+                  "index": 287
+                },
+                "region": {
+                  "startLine": 28,
+                  "startColumn": 44,
+                  "endLine": 28,
+                  "endColumn": 62
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "index": 288
+                },
+                "region": {
+                  "startLine": 27,
+                  "startColumn": 11,
+                  "endLine": 27,
+                  "endColumn": 20
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "index": 288
+                },
+                "region": {
+                  "startLine": 28,
+                  "startColumn": 25,
+                  "endLine": 28,
+                  "endColumn": 34
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "index": 288
+                },
+                "region": {
+                  "startLine": 29,
+                  "startColumn": 18,
+                  "endLine": 29,
+                  "endColumn": 27
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "index": 288
+                },
+                "region": {
+                  "startLine": 30,
+                  "startColumn": 24,
+                  "endLine": 30,
+                  "endColumn": 33
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "index": 288
+                },
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 18,
+                  "endLine": 31,
+                  "endColumn": 27
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "index": 288
+                },
+                "region": {
+                  "startLine": 32,
+                  "startColumn": 25,
+                  "endLine": 32,
+                  "endColumn": 34
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "eval with argument of type Identifier"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/captcha.ts",
+                  "index": 289
+                },
+                "region": {
+                  "startLine": 22,
+                  "startColumn": 20,
+                  "endLine": 22,
+                  "endColumn": 36
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-eval-with-expression",
+          "ruleIndex": 2
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Potential timing attack, left side: true"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/changePassword.ts",
+                  "index": 290
+                },
+                "region": {
+                  "startLine": 28,
+                  "startColumn": 5,
+                  "endLine": 31,
+                  "endColumn": 6
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-possible-timing-attacks",
+          "ruleIndex": 3
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/currentUser.ts",
+                  "index": 297
+                },
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 15,
+                  "endLine": 31,
+                  "endColumn": 30
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/dataErasure.ts",
+                  "index": 298
+                },
+                "region": {
+                  "startLine": 49,
+                  "startColumn": 21,
+                  "endLine": 49,
+                  "endColumn": 37
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/dataErasure.ts",
+                  "index": 298
+                },
+                "region": {
+                  "startLine": 91,
+                  "startColumn": 21,
+                  "endLine": 91,
+                  "endColumn": 37
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found createWriteStream from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/fileUpload.ts",
+                  "index": 304
+                },
+                "region": {
+                  "startLine": 34,
+                  "startColumn": 38,
+                  "endLine": 34,
+                  "endColumn": 92
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found readFile from package \"node:fs/promises\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts",
+                  "index": 307
+                },
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 31,
+                  "endLine": 31,
+                  "endColumn": 98
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found readFile from package \"node:fs/promises\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts",
+                  "index": 307
+                },
+                "region": {
+                  "startLine": 40,
+                  "startColumn": 42,
+                  "endLine": 40,
+                  "endColumn": 79
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts",
+                  "index": 307
+                },
+                "region": {
+                  "startLine": 84,
+                  "startColumn": 69,
+                  "endLine": 84,
+                  "endColumn": 85
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts",
+                  "index": 307
+                },
+                "region": {
+                  "startLine": 84,
+                  "startColumn": 90,
+                  "endLine": 84,
+                  "endColumn": 104
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found createWriteStream from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/order.ts",
+                  "index": 314
+                },
+                "region": {
+                  "startLine": 45,
+                  "startColumn": 39,
+                  "endLine": 45,
+                  "endColumn": 87
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found writeFile from package \"node:fs/promises\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/profileImageFileUpload.ts",
+                  "index": 320
+                },
+                "region": {
+                  "startLine": 42,
+                  "startColumn": 13,
+                  "endLine": 42,
+                  "endColumn": 43
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found createWriteStream from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/profileImageUrlUpload.ts",
+                  "index": 321
+                },
+                "region": {
+                  "startLine": 29,
+                  "startColumn": 30,
+                  "endLine": 29,
+                  "endColumn": 152
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts",
+                  "index": 326
+                },
+                "region": {
+                  "startLine": 68,
+                  "startColumn": 13,
+                  "endLine": 68,
+                  "endColumn": 24
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts",
+                  "index": 326
+                },
+                "region": {
+                  "startLine": 69,
+                  "startColumn": 18,
+                  "endLine": 69,
+                  "endColumn": 29
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts",
+                  "index": 326
+                },
+                "region": {
+                  "startLine": 79,
+                  "startColumn": 13,
+                  "endLine": 79,
+                  "endColumn": 24
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts",
+                  "index": 326
+                },
+                "region": {
+                  "startLine": 80,
+                  "startColumn": 18,
+                  "endLine": 80,
+                  "endColumn": 29
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 32,
+                  "startColumn": 72,
+                  "endLine": 32,
+                  "endColumn": 85
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 32,
+                  "startColumn": 116,
+                  "endLine": 32,
+                  "endColumn": 129
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 51,
+                  "startColumn": 21,
+                  "endLine": 51,
+                  "endColumn": 45
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 52,
+                  "startColumn": 74,
+                  "endLine": 52,
+                  "endColumn": 98
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 65,
+                  "startColumn": 11,
+                  "endLine": 65,
+                  "endColumn": 22
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 65,
+                  "startColumn": 37,
+                  "endLine": 65,
+                  "endColumn": 48
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 66,
+                  "startColumn": 11,
+                  "endLine": 66,
+                  "endColumn": 22
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 66,
+                  "startColumn": 44,
+                  "endLine": 66,
+                  "endColumn": 55
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 67,
+                  "startColumn": 22,
+                  "endLine": 67,
+                  "endColumn": 33
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 68,
+                  "startColumn": 13,
+                  "endLine": 68,
+                  "endColumn": 24
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "index": 329
+                },
+                "region": {
+                  "startLine": 68,
+                  "startColumn": 54,
+                  "endLine": 68,
+                  "endColumn": 65
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/showProductReviews.ts",
+                  "index": 331
+                },
+                "region": {
+                  "startLine": 41,
+                  "startColumn": 35,
+                  "endLine": 41,
+                  "endColumn": 45
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/showProductReviews.ts",
+                  "index": 331
+                },
+                "region": {
+                  "startLine": 42,
+                  "startColumn": 11,
+                  "endLine": 42,
+                  "endColumn": 21
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/userProfile.ts",
+                  "index": 336
+                },
+                "region": {
+                  "startLine": 55,
+                  "startColumn": 19,
+                  "endLine": 55,
+                  "endColumn": 35
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "eval with argument of type Identifier"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/userProfile.ts",
+                  "index": 336
+                },
+                "region": {
+                  "startLine": 65,
+                  "startColumn": 22,
+                  "endLine": 65,
+                  "endColumn": 32
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-eval-with-expression",
+          "ruleIndex": 2
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found statSync from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "index": 338
+                },
+                "region": {
+                  "startLine": 21,
+                  "startColumn": 18,
+                  "endLine": 21,
+                  "endColumn": 35
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found createReadStream from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "index": 338
+                },
+                "region": {
+                  "startLine": 29,
+                  "startColumn": 20,
+                  "endLine": 29,
+                  "endColumn": 61
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found createReadStream from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "index": 338
+                },
+                "region": {
+                  "startLine": 45,
+                  "startColumn": 7,
+                  "endLine": 45,
+                  "endColumn": 32
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "index": 338
+                },
+                "region": {
+                  "startLine": 60,
+                  "startColumn": 21,
+                  "endLine": 60,
+                  "endColumn": 37
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found readFileSync from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "index": 338
+                },
+                "region": {
+                  "startLine": 82,
+                  "startColumn": 16,
+                  "endLine": 82,
+                  "endColumn": 99
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "index": 339
+                },
+                "region": {
+                  "startLine": 22,
+                  "startColumn": 7,
+                  "endLine": 22,
+                  "endColumn": 21
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "index": 339
+                },
+                "region": {
+                  "startLine": 23,
+                  "startColumn": 12,
+                  "endLine": 23,
+                  "endColumn": 26
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found readFileSync from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "index": 339
+                },
+                "region": {
+                  "startLine": 30,
+                  "startColumn": 23,
+                  "endLine": 30,
+                  "endColumn": 61
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "index": 339
+                },
+                "region": {
+                  "startLine": 42,
+                  "startColumn": 3,
+                  "endLine": 42,
+                  "endColumn": 17
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Generic Object Injection Sink"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "index": 339
+                },
+                "region": {
+                  "startLine": 46,
+                  "startColumn": 10,
+                  "endLine": 46,
+                  "endColumn": 24
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-object-injection",
+          "ruleIndex": 0
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found existsSync from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "index": 339
+                },
+                "region": {
+                  "startLine": 82,
+                  "startColumn": 9,
+                  "endLine": 82,
+                  "endColumn": 70
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found readFileSync from package \"node:fs\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "index": 339
+                },
+                "region": {
+                  "startLine": 83,
+                  "startColumn": 46,
+                  "endLine": 83,
+                  "endColumn": 117
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found stat from package \"node:fs/promises\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeSnippet.ts",
+                  "index": 340
+                },
+                "region": {
+                  "startLine": 89,
+                  "startColumn": 13,
+                  "endLine": 89,
+                  "endColumn": 68
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Found readFile from package \"node:fs/promises\" with non literal argument at index 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeSnippet.ts",
+                  "index": 340
+                },
+                "region": {
+                  "startLine": 90,
+                  "startColumn": 50,
+                  "endLine": 90,
+                  "endColumn": 131
+                }
+              }
+            }
+          ],
+          "ruleId": "security/detect-non-literal-fs-filename",
+          "ruleIndex": 4
+        }
+      ],
+      "invocations": [
+        {
+          "toolConfigurationNotifications": [
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'no-loss-of-precision')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts",
+                      "index": 184
+                    },
+                    "region": {
+                      "startLine": 159,
+                      "startColumn": 9
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'no-loss-of-precision')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts",
+                      "index": 184
+                    },
+                    "region": {
+                      "startLine": 163,
+                      "startColumn": 9
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'no-loss-of-precision')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.ts",
+                      "index": 185
+                    },
+                    "region": {
+                      "startLine": 42,
+                      "startColumn": 3
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'eqeqeq')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/routes/basket.ts",
+                      "index": 287
+                    },
+                    "region": {
+                      "startLine": 24,
+                      "startColumn": 79
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'eqeqeq')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                      "index": 288
+                    },
+                    "region": {
+                      "startLine": 37,
+                      "startColumn": 109
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'eqeqeq')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                      "index": 288
+                    },
+                    "region": {
+                      "startLine": 45,
+                      "startColumn": 188
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'eqeqeq')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                      "index": 288
+                    },
+                    "region": {
+                      "startLine": 70,
+                      "startColumn": 145
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'no-eval')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/routes/captcha.ts",
+                      "index": 289
+                    },
+                    "region": {
+                      "startLine": 22,
+                      "startColumn": 48
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'eqeqeq')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/routes/order.ts",
+                      "index": 314
+                    },
+                    "region": {
+                      "startLine": 201,
+                      "startColumn": 55
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'no-eval')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/routes/userProfile.ts",
+                      "index": 336
+                    },
+                    "region": {
+                      "startLine": 65,
+                      "startColumn": 33
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            },
+            {
+              "level": "warning",
+              "message": {
+                "text": "Unused eslint-disable directive (no problems were reported from 'eqeqeq')."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "file:///home/claude/ext/juice-shop/routes/verify.ts",
+                      "index": 337
+                    },
+                    "region": {
+                      "startLine": 34,
+                      "startColumn": 58
+                    }
+                  }
+                }
+              ],
+              "descriptor": {
+                "id": "ESL0999"
+              }
+            }
+          ],
+          "executionSuccessful": true
+        }
+      ]
+    }
+  ]
+}
