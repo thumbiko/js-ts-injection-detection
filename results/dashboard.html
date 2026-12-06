@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Taint analysis results</title>
+<style>
+body{font:14px/1.5 system-ui,sans-serif;margin:24px;color:#1d2433;background:#f7f8fa}
+h1{font-size:20px;margin:0}h2{font-size:16px;margin:28px 0 8px}.sub{color:#5b6475;margin:4px 0 0}
+table{border-collapse:collapse;background:#fff;width:100%;font-size:13px}
+th,td{border:1px solid #e1e4ea;padding:5px 8px;text-align:left}th{background:#eef1f6}
+.mono{font-family:ui-monospace,monospace;font-size:12px}
+.tp{background:#d9f2e3}.tn{color:#8a93a3}.fp{background:#fde2c8}.fn{background:#f8d0d0;font-weight:600}
+.bar{position:relative;background:#eef1f6;height:18px;min-width:140px}.bar span{display:block;height:100%;background:#3d6fd8}
+.bar em{position:absolute;right:6px;top:0;font-style:normal;font-size:12px}
+.note{background:#fff8e1;border:1px solid #f1d98a;padding:8px 12px;margin-top:12px}
+.legend span{display:inline-block;padding:1px 8px;margin-right:6px}
+</style></head><body>
+<h1>Static taint analysis: XSS and SQLi detection results</h1>
+<p class="sub">Generated 2026-12-06T01:47:55.838Z from 3 SARIF file(s) and 26 labelled samples. Read-only view.</p>
+<div class="note">File-level scoring: one sample = one decision per class. Labels were fixed before tools were run.</div>
+<h2>1. Metrics per tool</h2>
+<table><tr><th>Tool / run</th><th>Class</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Precision</th><th>Recall</th><th>F1</th></tr><tr><td>prototype-stage1</td><td>XSS</td><td>3</td><td>0</td><td>4</td><td>19</td>
+<td>1.000</td><td>0.429</td><td><div class="bar"><span style="width:60.0%"></span><em>0.600</em></div></td></tr><tr><td>prototype-stage1</td><td>SQLI</td><td>3</td><td>0</td><td>2</td><td>21</td>
+<td>1.000</td><td>0.600</td><td><div class="bar"><span style="width:75.0%"></span><em>0.750</em></div></td></tr><tr><td>prototype-stage2</td><td>XSS</td><td>4</td><td>0</td><td>3</td><td>19</td>
+<td>1.000</td><td>0.571</td><td><div class="bar"><span style="width:72.7%"></span><em>0.727</em></div></td></tr><tr><td>prototype-stage2</td><td>SQLI</td><td>4</td><td>0</td><td>1</td><td>21</td>
+<td>1.000</td><td>0.800</td><td><div class="bar"><span style="width:88.9%"></span><em>0.889</em></div></td></tr><tr><td>prototype-stage3</td><td>XSS</td><td>7</td><td>0</td><td>0</td><td>19</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr><tr><td>prototype-stage3</td><td>SQLI</td><td>5</td><td>0</td><td>0</td><td>21</td>
+<td>1.000</td><td>1.000</td><td><div class="bar"><span style="width:100.0%"></span><em>1.000</em></div></td></tr></table>
+<h2>2. Per-sample results (use for error analysis)</h2>
+<p class="legend"><span class="tp">TP caught</span><span class="fn">FN missed</span><span class="fp">FP false alarm</span><span class="tn">TN</span></p>
+<table><tr><th>ID</th><th>File</th><th>Class</th><th>Label</th><th>Flow type</th><th title="ts-taint-prototype 0.1.0-stage1">prototype-stage1</th><th title="ts-taint-prototype 0.1.0-stage2">prototype-stage2</th><th title="ts-taint-prototype 0.1.0-stage3">prototype-stage3</th></tr><tr><td>V01</td><td class="mono">vulnerable/xss_sync_direct.ts</td><td>XSS</td>
+<td>vulnerable</td><td>sync</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>V02</td><td class="mono">vulnerable/xss_sync_template.ts</td><td>XSS</td>
+<td>vulnerable</td><td>sync</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>V03</td><td class="mono">vulnerable/sqli_sync_concat.ts</td><td>SQLI</td>
+<td>vulnerable</td><td>sync</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>V04</td><td class="mono">vulnerable/sqli_template_literal.ts</td><td>SQLI</td>
+<td>vulnerable</td><td>sync</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>V05</td><td class="mono">vulnerable/xss_document_write.ts</td><td>XSS</td>
+<td>vulnerable</td><td>sync</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>V06</td><td class="mono">vulnerable/sqli_await_concat.ts</td><td>SQLI</td>
+<td>vulnerable</td><td>await</td><td class="fn">FN</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>V07</td><td class="mono">vulnerable/xss_await_helper.ts</td><td>XSS</td>
+<td>vulnerable</td><td>await</td><td class="fn">FN</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>V08</td><td class="mono">vulnerable/xss_then_callback.ts</td><td>XSS</td>
+<td>vulnerable</td><td>callback</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr><tr><td>V09</td><td class="mono">vulnerable/sqli_then_callback.ts</td><td>SQLI</td>
+<td>vulnerable</td><td>callback</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr><tr><td>V10</td><td class="mono">vulnerable/xss_local_function.ts</td><td>XSS</td>
+<td>vulnerable</td><td>callback</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr><tr><td>V11</td><td class="mono">vulnerable/xss_jsx_component.tsx</td><td>XSS</td>
+<td>vulnerable</td><td>component</td><td class="fn">FN</td><td class="fn">FN</td><td class="tp">TP</td></tr><tr><td>V12</td><td class="mono">vulnerable/sqli_local_helper.ts</td><td>SQLI</td>
+<td>vulnerable</td><td>sync</td><td class="tp">TP</td><td class="tp">TP</td><td class="tp">TP</td></tr><tr><td>S01</td><td class="mono">safe/xss_literal_innerhtml.ts</td><td>XSS</td>
+<td>safe</td><td>none</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S02</td><td class="mono">safe/sqli_parameterised.ts</td><td>SQLI</td>
+<td>safe</td><td>parameterised</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S03</td><td class="mono">safe/xss_dompurify.ts</td><td>XSS</td>
+<td>safe</td><td>sanitiser</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S04</td><td class="mono">safe/xss_textcontent.ts</td><td>XSS</td>
+<td>safe</td><td>none</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S05</td><td class="mono">safe/sqli_parseint.ts</td><td>SQLI</td>
+<td>safe</td><td>sanitiser</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S06</td><td class="mono">safe/sqli_constant_concat.ts</td><td>SQLI</td>
+<td>safe</td><td>none</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S07</td><td class="mono">safe/xss_async_static.ts</td><td>XSS</td>
+<td>safe</td><td>await</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S08</td><td class="mono">safe/xss_then_textcontent.ts</td><td>XSS</td>
+<td>safe</td><td>callback</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S09</td><td class="mono">safe/xss_local_fn_literal.ts</td><td>XSS</td>
+<td>safe</td><td>callback</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S10</td><td class="mono">safe/xss_jsx_static.tsx</td><td>XSS</td>
+<td>safe</td><td>component</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S11</td><td class="mono">safe/sqli_tainted_console.ts</td><td>SQLI</td>
+<td>safe</td><td>none</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S12</td><td class="mono">safe/xss_unrelated_taint.ts</td><td>XSS</td>
+<td>safe</td><td>none</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S13</td><td class="mono">safe/sqli_param_array.ts</td><td>SQLI</td>
+<td>safe</td><td>parameterised</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr><tr><td>S14</td><td class="mono">safe/xss_then_callback_textcontent.ts</td><td>XSS</td>
+<td>safe</td><td>callback</td><td class="tn">TN</td><td class="tn">TN</td><td class="tn">TN</td></tr></table>
+</body></html>

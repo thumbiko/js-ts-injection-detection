@@ -13,6 +13,7 @@ Research question: can a taint-flow-aware analyser, modelling async flow and cal
 | ESLint baseline | Config written, UNTESTED. Install and run per step 4. |
 | Juice Shop and repo samples | NOT done. This is the real evaluation work. |
 | Second labelling pass, kappa | NOT done. You do it. |
+| Dashboard | `node scripts/build-dashboard.js` writes results/dashboard.html (read-only). |
 | Report | Skeleton only (`docs/report-skeleton.md`). Your words, your analysis. |
 
 ## Setup (VS Code, PowerShell)
