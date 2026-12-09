@@ -12,7 +12,7 @@ const { ESLint } = require('eslint');
   if (!out || !targets.length) { console.error('Usage: node scripts/run-eslint.js <out.sarif> <folder>...'); process.exit(1); }
   const cwd = path.resolve('..'); // ESLint ignores files outside cwd, so lint from the repo's parent folder
   const eslint = new ESLint({ cwd, overrideConfigFile: path.resolve('baseline/eslint.config.mjs') });
-  const patterns = targets.map((t) => path.relative(cwd, path.resolve(t)).split(path.sep).join('/') + '/**/*.{ts,tsx}');
+  const patterns = targets.map((t) => path.relative(cwd, path.resolve(t)).split(path.sep).join('/') + '/**/*.{js,jsx,ts,tsx}');
   const results = await eslint.lintFiles(patterns);
   const fmt = await eslint.loadFormatter(require.resolve('@microsoft/eslint-formatter-sarif'));
   fs.writeFileSync(out, await fmt.format(results));

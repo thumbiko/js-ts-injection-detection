@@ -1,6 +1,6 @@
 # Evaluation summary
 
-Generated 2026-12-06T02:19:37.138Z. File-level scoring.
+Generated 2026-12-09T01:43:04.335Z. File-level scoring.
 
 ## Pilot corpus (author-written, 26 files)
 
