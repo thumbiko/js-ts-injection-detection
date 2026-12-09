@@ -39,7 +39,7 @@ node scripts/evaluate-all.js
 start results\dashboard-juiceshop.html
 ```
 
-## Threats to validity (put these in your report, do not hide them)
+## Threats to validity 
 
 - Pilot corpus is written by the same author as the analyser: optimistic bias, and it uses a generic db.query API that favours the prototype.
 - The Angular model was added after seeing the first Juice Shop results: it is tuned on the test set. Report both configurations.

@@ -1,5 +1,5 @@
 'use strict';
-// One command for the whole evaluation (run Semgrep first with scripts/run-semgrep.ps1).
+// One command for the whole evaluation 
 // Usage: node scripts/evaluate-all.js [path-to-juice-shop]   (default ../juice-shop)
 const fs = require('fs');
 const { execFileSync } = require('child_process');

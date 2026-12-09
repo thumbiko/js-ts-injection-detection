@@ -1,7 +1,7 @@
 'use strict';
 // Runs the prototype on any folder (e.g. Juice Shop) at stages 1-3 and writes SARIF to results/.
-// Usage: node scripts/run-target.js <folder> <runName> [--angular]
-//   <folder> may be several folders joined with commas:
+
+
 //   node scripts/run-target.js ../juice-shop/routes,../juice-shop/frontend/src/app juiceshop --angular
 const fs = require('fs');
 const path = require('path');
