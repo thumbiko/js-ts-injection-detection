@@ -1,5 +1,6 @@
 'use strict';
 // Prototype taint analyser for XSS and SQLi in TypeScript/JavaScript.
+
 // Built in three stages, selected with the `stage` argument:
 //   stage 1: synchronous intra-procedural flow (variables, templates, concatenation, helper return values)
 //   stage 2: + await (taint survives await)

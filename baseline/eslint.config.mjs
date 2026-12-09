@@ -1,4 +1,4 @@
-// ESLint baseline (flat config). UNTESTED in this build: install the packages in README step 4 and run it once to confirm.
+// ESLint baseline (flat config). 
 import security from 'eslint-plugin-security';
 import noUnsanitized from 'eslint-plugin-no-unsanitized';
 import tsParser from '@typescript-eslint/parser';
