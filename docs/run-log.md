@@ -1,0 +1,2 @@
+- 2026-12-09 04:53 | semgrep 1.182.1 | rules 8eb1ac1eaf0926a8b0434a68552f74edcda40db4 | target=corpus | exit=0
+- 2026-12-09 04:53 | semgrep 1.182.1 | rules 8eb1ac1eaf0926a8b0434a68552f74edcda40db4 | target=juice-shop | exit=0

@@ -65,1717 +65,1717 @@
       "artifacts": [
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/address-form.schema.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/address-form.schema.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/backup.model.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/backup.model.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/challenge.model.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/challenge.model.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/deliveryMethod.model.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/deliveryMethod.model.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/hint.model.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/hint.model.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/product.model.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/product.model.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/review-form.schema.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/review-form.schema.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/review.model.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/review.model.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Models/securityQuestion.model.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Models/securityQuestion.model.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/address.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/address.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/address.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/address.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/administration.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/administration.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/administration.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/administration.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/basket.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/basket.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/basket.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/basket.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/captcha.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/captcha.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/captcha.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/captcha.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/challenge.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/challenge.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/challenge.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/challenge.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/chat.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/chat.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/chat.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/chat.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/code-fixes.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/code-fixes.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/code-fixes.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/code-fixes.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/code-snippet.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/code-snippet.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/code-snippet.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/code-snippet.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/complaint.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/complaint.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/complaint.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/complaint.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/configuration.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/configuration.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/configuration.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/configuration.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/conversation-storage.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/conversation-storage.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/conversation-storage.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/conversation-storage.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/country-mapping.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/country-mapping.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/country-mapping.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/country-mapping.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/ctf-system-wide-notification.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/ctf-system-wide-notification.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/ctf-system-wide-notification.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/ctf-system-wide-notification.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/data-subject.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/data-subject.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/data-subject.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/data-subject.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/delivery.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/delivery.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/delivery.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/delivery.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/feedback.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/feedback.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/feedback.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/feedback.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/hint.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/hint.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/hints.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/hints.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/image-captcha.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/image-captcha.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/image-captcha.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/image-captcha.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/keys.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/keys.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/keys.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/keys.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/languages.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/languages.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/languages.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/languages.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/local-backup.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/local-backup.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/local-backup.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/local-backup.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/order-history.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/order-history.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/order-history.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/order-history.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/passkey.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/passkey.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/passkey.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/passkey.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/payment.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/payment.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/payment.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/payment.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/photo-wall.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/photo-wall.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/photo-wall.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/photo-wall.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/product-review.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/product-review.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/product-review.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/product-review.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/product.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/product.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/product.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/product.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/quantity.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/quantity.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/quantity.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/quantity.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/recycle.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/recycle.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/recycle.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/recycle.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/request.interceptor.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/request.interceptor.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/security-answer.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/security-answer.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/security-answer.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/security-answer.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/security-question.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/security-question.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/security-question.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/security-question.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/snack-bar-helper.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/snack-bar-helper.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/snack-bar-helper.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/snack-bar-helper.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/socket-io.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/socket-io.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/socket-io.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/socket-io.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/tags.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/tags.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/tags.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/tags.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/track-order.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/track-order.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/track-order.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/track-order.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/two-factor-auth-service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/two-factor-auth-service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/two-factor-auth-service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/two-factor-auth-service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/user.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/user.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/user.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/user.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/vuln-lines.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/vuln-lines.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/vuln-lines.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/vuln-lines.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/wallet.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/wallet.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/wallet.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/wallet.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/window-ref.service.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/window-ref.service.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/window-ref.service.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/window-ref.service.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/about/about.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/about/about.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/accounting/accounting.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/accounting/accounting.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/accounting/accounting.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/accounting/accounting.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address-create/address-create.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/address-create/address-create.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address-create/address-create.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/address-create/address-create.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address-select/address-select.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/address-select/address-select.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address-select/address-select.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/address-select/address-select.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address/address.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/address/address.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/address/address.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/address/address.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/administration/administration.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/administration/administration.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/administration/administration.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/administration/administration.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/app.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/app.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.guard.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/app.guard.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.guard.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/app.guard.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.routing.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/app.routing.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/basket/basket.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/basket/basket.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/basket/basket.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/basket/basket.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/challenge-solved-notification/challenge-solved-notification.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/challenge-status-badge/challenge-status-badge.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/challenge-status-badge/challenge-status-badge.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/challenge-status-badge/challenge-status-badge.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/challenge-status-badge/challenge-status-badge.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/change-password/change-password.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/change-password/change-password.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/change-password/change-password.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/change-password/change-password.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-input-box/chat-input-box.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-input-box/chat-input-box.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-input-box/chat-input-box.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-input-box/chat-input-box.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-page/chat-welcome-page.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-welcome-page/chat-welcome-page.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat.model.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat.model.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chatbot.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chatbot.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chatbot.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chatbot.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge-page.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge-page.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge-page.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge-page.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge.types.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/coding-challenge.types.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/coding-challenge-find-it.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/coding-challenge-find-it.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/coding-challenge-find-it.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/coding-challenge-find-it.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-fix-it/coding-challenge-fix-it.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-fix-it/coding-challenge-fix-it.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-fix-it/coding-challenge-fix-it.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-fix-it/coding-challenge-fix-it.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-section/coding-challenge-section.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-section/coding-challenge-section.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-section/coding-challenge-section.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-section/coding-challenge-section.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/helpers/handle-verdict.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/helpers/handle-verdict.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/helpers/handle-verdict.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/helpers/handle-verdict.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/complaint/complaint.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/complaint/complaint.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/complaint/complaint.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/complaint/complaint.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/contact/contact.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/contact/contact.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/contact/contact.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/contact/contact.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/ctf-system-wide-notification/ctf-system-wide-notification.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/ctf-system-wide-notification/ctf-system-wide-notification.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/ctf-system-wide-notification/ctf-system-wide-notification.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/ctf-system-wide-notification/ctf-system-wide-notification.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/data-export/data-export.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/data-export/data-export.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/data-export/data-export.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/data-export/data-export.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/delivery-method/delivery-method.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/delivery-method/delivery-method.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/delivery-method/delivery-method.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/delivery-method/delivery-method.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/deluxe-user/deluxe-user.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/deluxe-user/deluxe-user.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/deluxe-user/deluxe-user.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/deluxe-user/deluxe-user.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/error-page/error-page.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/error-page/error-page.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/error-page/error-page.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/error-page/error-page.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/faucet/faucet.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/faucet/faucet.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/faucet/faucet.module.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/faucet/faucet.module.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/feedback-details/feedback-details.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/feedback-details/feedback-details.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/feedback-details/feedback-details.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/feedback-details/feedback-details.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/forgot-password/forgot-password.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/forgot-password/forgot-password.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/forgot-password/forgot-password.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/forgot-password/forgot-password.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/last-login-ip/last-login-ip.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/last-login-ip/last-login-ip.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/last-login-ip/last-login-ip.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/last-login-ip/last-login-ip.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/login/login.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/login/login.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/login/login.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/login/login.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/manage-passkeys/passkey-providers.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/manage-passkeys/passkey-providers.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/mat-search-bar/abstract-value-accessor.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/mat-search-bar/abstract-value-accessor.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/mat-search-bar/mat-search-bar.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/mat-search-bar/mat-search-bar.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/mat-search-bar/mat-search-bar.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/mat-search-bar/mat-search-bar.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/navbar/navbar.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/navbar/navbar.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/navbar/navbar.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/navbar/navbar.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/nft-unlock/nft-unlock.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/nft-unlock/nft-unlock.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/nft-unlock/nft-unlock.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/nft-unlock/nft-unlock.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/oauth/oauth.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/oauth/oauth.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/oauth/oauth.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/oauth/oauth.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-completion/order-completion.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/order-completion/order-completion.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-completion/order-completion.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/order-completion/order-completion.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-history/order-history.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/order-history/order-history.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-history/order-history.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/order-history/order-history.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-summary/order-summary.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/order-summary/order-summary.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/order-summary/order-summary.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/order-summary/order-summary.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/password-strength-info/password-strength-info.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/password-strength-info/password-strength-info.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/password-strength-info/password-strength-info.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/password-strength-info/password-strength-info.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/password-strength/password-strength.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/password-strength/password-strength.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/password-strength/password-strength.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/password-strength/password-strength.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/payment-method/payment-method.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment/payment.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/payment/payment.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment/payment.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/payment/payment.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/photo-wall/mime-type.validator.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/photo-wall/mime-type.validator.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/photo-wall/mime-type.validator.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/photo-wall/mime-type.validator.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/photo-wall/photo-wall.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/photo-wall/photo-wall.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/photo-wall/photo-wall.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/photo-wall/photo-wall.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/privacy-policy/privacy-policy.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/privacy-policy/privacy-policy.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/privacy-policy/privacy-policy.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/privacy-policy/privacy-policy.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/privacy-security/privacy-security.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/privacy-security/privacy-security.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/privacy-security/privacy-security.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/privacy-security/privacy-security.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-details/product-details.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product-details/product-details.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-details/product-details.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product-details/product-details.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-image/product-image.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product-image/product-image.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-image/product-image.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product-image/product-image.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-review-edit/product-review-edit.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product-review-edit/product-review-edit.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product-review-edit/product-review-edit.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product-review-edit/product-review-edit.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product/product.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product/product.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/purchase-basket/purchase-basket.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/purchase-basket/purchase-basket.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/purchase-basket/purchase-basket.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/purchase-basket/purchase-basket.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/qr-code/qr-code.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/qr-code/qr-code.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/qr-code/qr-code.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/qr-code/qr-code.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/recycle/recycle.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/recycle/recycle.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/recycle/recycle.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/recycle/recycle.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/register/register.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/register/register.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/register/register.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/register/register.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/roles.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/roles.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/saved-address/saved-address.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/saved-address/saved-address.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/saved-address/saved-address.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/saved-address/saved-address.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/saved-payment-methods/saved-payment-methods.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/saved-payment-methods/saved-payment-methods.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/saved-payment-methods/saved-payment-methods.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/saved-payment-methods/saved-payment-methods.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/challenge-card/challenge-card.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/challenge-card/challenge-card.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/challenges-unavailable-warning/challenges-unavailable-warning.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/coding-challenge-progress-score-card/coding-challenge-progress-score-card.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/coding-challenge-progress-score-card/coding-challenge-progress-score-card.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/coding-challenge-progress-score-card/coding-challenge-progress-score-card.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/coding-challenge-progress-score-card/coding-challenge-progress-score-card.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/difficulty-overview-score-card/difficulty-overview-score-card.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/difficulty-overview-score-card/difficulty-overview-score-card.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/difficulty-overview-score-card/difficulty-overview-score-card.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/difficulty-overview-score-card/difficulty-overview-score-card.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/difficulty-stars/difficulty-stars.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/difficulty-stars/difficulty-stars.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/components/category-filter/category-filter.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/components/category-filter/category-filter.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/components/category-filter/category-filter.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/components/category-filter/category-filter.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/components/score-board-additional-settings-dialog/score-board-additional-settings-dialog.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/components/score-board-additional-settings-dialog/score-board-additional-settings-dialog.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/components/score-board-additional-settings-dialog/score-board-additional-settings-dialog.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/components/score-board-additional-settings-dialog/score-board-additional-settings-dialog.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/pipes/difficulty-selection-summary.pipe.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/pipes/difficulty-selection-summary.pipe.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/pipes/difficulty-selection-summary.pipe.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/pipes/difficulty-selection-summary.pipe.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/hacking-challenge-progress-score-card/hacking-challenge-progress-score-card.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/hacking-challenge-progress-score-card/hacking-challenge-progress-score-card.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/hacking-challenge-progress-score-card/hacking-challenge-progress-score-card.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/hacking-challenge-progress-score-card/hacking-challenge-progress-score-card.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/score-card/score-card.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/score-card/score-card.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/score-card/score-card.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/score-card/score-card.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/tutorial-mode-warning/tutorial-mode-warning.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/tutorial-mode-warning/tutorial-mode-warning.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/tutorial-mode-warning/tutorial-mode-warning.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/tutorial-mode-warning/tutorial-mode-warning.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/warning-card/warning-card.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/warning-card/warning-card.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/filter-settings/FilterSetting.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/filter-settings/FilterSetting.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/filter-settings/query-params-converters.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/filter-settings/query-params-converters.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/filter-settings/query-params-coverter.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/filter-settings/query-params-coverter.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/helpers/challenge-filtering.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/helpers/challenge-filtering.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/helpers/challenge-filtering.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/helpers/challenge-filtering.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/helpers/challenge-sorting.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/helpers/challenge-sorting.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/helpers/challenge-sorting.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/helpers/challenge-sorting.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/score-board.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/score-board.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/score-board.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/score-board.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/types/EnrichedChallenge.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/types/EnrichedChallenge.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/search-result/search-result.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/search-result/search-result.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/server-started-notification/server-started-notification.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/server-started-notification/server-started-notification.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/server-started-notification/server-started-notification.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/server-started-notification/server-started-notification.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/shared/codemirror-extensions.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/shared/codemirror-extensions.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/shared/codemirror-extensions.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/shared/codemirror-extensions.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/shared/codemirror-theme.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/shared/codemirror-theme.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/sidenav/sidenav.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/sidenav/sidenav.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/token-sale/token-sale.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/token-sale/token-sale.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/token-sale/token-sale.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/token-sale/token-sale.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/track-result/track-result.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/track-result/track-result.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/track-result/track-result.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/track-result/track-result.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/two-factor-auth/two-factor-auth.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/two-factor-auth/two-factor-auth.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/two-factor-auth/two-factor-auth.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/two-factor-auth/two-factor-auth.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/user-details/user-details.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/user-details/user-details.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/user-details/user-details.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/user-details/user-details.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.module.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/wallet-web3/wallet-web3.module.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet/wallet.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/wallet/wallet.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet/wallet.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/wallet/wallet.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.module.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.module.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/welcome-banner/welcome-banner.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/welcome-banner/welcome-banner.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/welcome-banner/welcome-banner.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/welcome-banner/welcome-banner.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/welcome/welcome.component.spec.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/welcome/welcome.component.spec.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/welcome/welcome.component.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/welcome/welcome.component.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/2fa.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/2fa.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/address.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/address.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/angular.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/angular.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/appConfiguration.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/appConfiguration.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/appVersion.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/appVersion.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/authenticatedUsers.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/authenticatedUsers.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/b2bOrder.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/b2bOrder.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/basket.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basket.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/captcha.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/captcha.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/changePassword.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/changePassword.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/chat.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/chat.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/checkKeys.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/checkKeys.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/continueCode.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/continueCode.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/countryMapping.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/countryMapping.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/coupon.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/coupon.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/createProductReviews.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/createProductReviews.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/currentUser.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/currentUser.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/dataErasure.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/dataErasure.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/dataExport.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/dataExport.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/delivery.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/delivery.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/deluxe.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/deluxe.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/easterEgg.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/easterEgg.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/fileServer.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/fileServer.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/fileUpload.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/fileUpload.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/imageCaptcha.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/imageCaptcha.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/keyServer.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/keyServer.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/languages.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/likeProductReviews.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/likeProductReviews.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/logfileServer.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/logfileServer.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/login.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/login.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/memory.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/memory.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/metrics.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/metrics.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/nftMint.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/nftMint.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/order.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/order.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/orderHistory.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/orderHistory.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/passkey.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/passkey.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/payment.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/payment.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/premiumReward.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/premiumReward.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/privacyPolicyProof.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/privacyPolicyProof.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/profileImageFileUpload.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/profileImageFileUpload.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/profileImageUrlUpload.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/profileImageUrlUpload.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/quarantineServer.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/quarantineServer.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/recycles.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/recycles.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/redirect.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/redirect.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/repeatNotification.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/repeatNotification.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/resetPassword.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/restoreProgress.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/restoreProgress.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/saveLoginIp.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/saveLoginIp.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/search.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/securityQuestion.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/securityQuestion.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/showProductReviews.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/showProductReviews.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/tags.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/tags.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/trackOrder.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/trackOrder.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/updateProductReviews.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/updateProductReviews.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/updateUserProfile.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/updateUserProfile.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/userProfile.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/userProfile.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/verify.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/verify.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/videoHandler.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeFixes.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeSnippet.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeSnippet.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/wallet.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/wallet.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/ext/juice-shop/routes/web3Wallet.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/web3Wallet.ts"
           }
         }
       ],
@@ -1789,7 +1789,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/Services/conversation-storage.service.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/Services/conversation-storage.service.ts",
                   "index": 30
                 },
                 "region": {
@@ -1813,7 +1813,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/about/about.component.ts",
                   "index": 91
                 },
                 "region": {
@@ -1837,7 +1837,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/about/about.component.ts",
                   "index": 91
                 },
                 "region": {
@@ -1861,7 +1861,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/about/about.component.ts",
                   "index": 91
                 },
                 "region": {
@@ -1885,7 +1885,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/about/about.component.ts",
                   "index": 91
                 },
                 "region": {
@@ -1909,7 +1909,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/about/about.component.ts",
                   "index": 91
                 },
                 "region": {
@@ -1933,7 +1933,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/about/about.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/about/about.component.ts",
                   "index": 91
                 },
                 "region": {
@@ -1957,7 +1957,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/app.routing.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/app.routing.ts",
                   "index": 106
                 },
                 "region": {
@@ -1980,7 +1980,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/change-password/change-password.component.spec.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/change-password/change-password.component.spec.ts",
                   "index": 113
                 },
                 "region": {
@@ -2004,7 +2004,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2028,7 +2028,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2052,7 +2052,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2076,7 +2076,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2100,7 +2100,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2124,7 +2124,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2148,7 +2148,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2172,7 +2172,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2196,7 +2196,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2220,7 +2220,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-conversation/chat-conversation.component.ts",
                   "index": 116
                 },
                 "region": {
@@ -2244,7 +2244,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts",
                   "index": 121
                 },
                 "region": {
@@ -2268,7 +2268,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/chatbot/chat-welcome-screen/chat-welcome-screen.component.ts",
                   "index": 121
                 },
                 "region": {
@@ -2292,7 +2292,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
                   "index": 131
                 },
                 "region": {
@@ -2316,7 +2316,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
                   "index": 131
                 },
                 "region": {
@@ -2340,7 +2340,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/format-selected-lines.ts",
                   "index": 131
                 },
                 "region": {
@@ -2364,7 +2364,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/data-export/data-export.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/data-export/data-export.component.ts",
                   "index": 145
                 },
                 "region": {
@@ -2388,7 +2388,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/faucet/faucet.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/faucet/faucet.component.ts",
                   "index": 152
                 },
                 "region": {
@@ -2411,7 +2411,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/manage-passkeys/manage-passkeys.component.ts",
                   "index": 163
                 },
                 "region": {
@@ -2435,7 +2435,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/oauth/oauth.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/oauth/oauth.component.ts",
                   "index": 173
                 },
                 "region": {
@@ -2459,7 +2459,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product/product.component.ts",
                   "index": 203
                 },
                 "region": {
@@ -2482,7 +2482,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product/product.component.ts",
                   "index": 203
                 },
                 "region": {
@@ -2506,7 +2506,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/product/product.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/product/product.component.ts",
                   "index": 203
                 },
                 "region": {
@@ -2530,7 +2530,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts",
                   "index": 231
                 },
                 "region": {
@@ -2554,7 +2554,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/score-board/components/filter-settings/filter-settings.component.ts",
                   "index": 231
                 },
                 "region": {
@@ -2578,7 +2578,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/search-result/search-result.component.ts",
                   "index": 252
                 },
                 "region": {
@@ -2601,7 +2601,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/search-result/search-result.component.ts",
                   "index": 252
                 },
                 "region": {
@@ -2625,7 +2625,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/search-result/search-result.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/search-result/search-result.component.ts",
                   "index": 252
                 },
                 "region": {
@@ -2649,7 +2649,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts",
                   "index": 258
                 },
                 "region": {
@@ -2673,7 +2673,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/sidenav/sidenav.component.spec.ts",
                   "index": 258
                 },
                 "region": {
@@ -2697,7 +2697,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
                   "index": 270
                 },
                 "region": {
@@ -2720,7 +2720,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
                   "index": 270
                 },
                 "region": {
@@ -2743,7 +2743,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/wallet-web3/wallet-web3.component.ts",
                   "index": 270
                 },
                 "region": {
@@ -2766,7 +2766,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
                   "index": 274
                 },
                 "region": {
@@ -2789,7 +2789,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
                   "index": 274
                 },
                 "region": {
@@ -2813,7 +2813,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
                   "index": 274
                 },
                 "region": {
@@ -2837,7 +2837,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
                   "index": 274
                 },
                 "region": {
@@ -2861,7 +2861,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/web3-sandbox/web3-sandbox.component.ts",
                   "index": 274
                 },
                 "region": {
@@ -2885,7 +2885,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/basket.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basket.ts",
                   "index": 287
                 },
                 "region": {
@@ -2909,7 +2909,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/basket.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basket.ts",
                   "index": 287
                 },
                 "region": {
@@ -2933,7 +2933,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                   "index": 288
                 },
                 "region": {
@@ -2957,7 +2957,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                   "index": 288
                 },
                 "region": {
@@ -2981,7 +2981,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                   "index": 288
                 },
                 "region": {
@@ -3005,7 +3005,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                   "index": 288
                 },
                 "region": {
@@ -3029,7 +3029,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                   "index": 288
                 },
                 "region": {
@@ -3053,7 +3053,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                   "index": 288
                 },
                 "region": {
@@ -3077,7 +3077,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/captcha.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/captcha.ts",
                   "index": 289
                 },
                 "region": {
@@ -3101,7 +3101,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/changePassword.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/changePassword.ts",
                   "index": 290
                 },
                 "region": {
@@ -3125,7 +3125,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/currentUser.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/currentUser.ts",
                   "index": 297
                 },
                 "region": {
@@ -3149,7 +3149,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/dataErasure.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/dataErasure.ts",
                   "index": 298
                 },
                 "region": {
@@ -3173,7 +3173,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/dataErasure.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/dataErasure.ts",
                   "index": 298
                 },
                 "region": {
@@ -3197,7 +3197,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/fileUpload.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/fileUpload.ts",
                   "index": 304
                 },
                 "region": {
@@ -3221,7 +3221,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/languages.ts",
                   "index": 307
                 },
                 "region": {
@@ -3245,7 +3245,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/languages.ts",
                   "index": 307
                 },
                 "region": {
@@ -3269,7 +3269,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/languages.ts",
                   "index": 307
                 },
                 "region": {
@@ -3293,7 +3293,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/languages.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/languages.ts",
                   "index": 307
                 },
                 "region": {
@@ -3317,7 +3317,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/order.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/order.ts",
                   "index": 314
                 },
                 "region": {
@@ -3341,7 +3341,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/profileImageFileUpload.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/profileImageFileUpload.ts",
                   "index": 320
                 },
                 "region": {
@@ -3365,7 +3365,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/profileImageUrlUpload.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/profileImageUrlUpload.ts",
                   "index": 321
                 },
                 "region": {
@@ -3389,7 +3389,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/resetPassword.ts",
                   "index": 326
                 },
                 "region": {
@@ -3413,7 +3413,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/resetPassword.ts",
                   "index": 326
                 },
                 "region": {
@@ -3437,7 +3437,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/resetPassword.ts",
                   "index": 326
                 },
                 "region": {
@@ -3461,7 +3461,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/resetPassword.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/resetPassword.ts",
                   "index": 326
                 },
                 "region": {
@@ -3485,7 +3485,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3509,7 +3509,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3533,7 +3533,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3557,7 +3557,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3581,7 +3581,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3605,7 +3605,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3629,7 +3629,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3653,7 +3653,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3677,7 +3677,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3701,7 +3701,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3725,7 +3725,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/search.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/search.ts",
                   "index": 329
                 },
                 "region": {
@@ -3749,7 +3749,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/showProductReviews.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/showProductReviews.ts",
                   "index": 331
                 },
                 "region": {
@@ -3773,7 +3773,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/showProductReviews.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/showProductReviews.ts",
                   "index": 331
                 },
                 "region": {
@@ -3797,7 +3797,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/userProfile.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/userProfile.ts",
                   "index": 336
                 },
                 "region": {
@@ -3821,7 +3821,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/userProfile.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/userProfile.ts",
                   "index": 336
                 },
                 "region": {
@@ -3845,7 +3845,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/videoHandler.ts",
                   "index": 338
                 },
                 "region": {
@@ -3869,7 +3869,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/videoHandler.ts",
                   "index": 338
                 },
                 "region": {
@@ -3893,7 +3893,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/videoHandler.ts",
                   "index": 338
                 },
                 "region": {
@@ -3917,7 +3917,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/videoHandler.ts",
                   "index": 338
                 },
                 "region": {
@@ -3941,7 +3941,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/videoHandler.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/videoHandler.ts",
                   "index": 338
                 },
                 "region": {
@@ -3965,7 +3965,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeFixes.ts",
                   "index": 339
                 },
                 "region": {
@@ -3989,7 +3989,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeFixes.ts",
                   "index": 339
                 },
                 "region": {
@@ -4013,7 +4013,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeFixes.ts",
                   "index": 339
                 },
                 "region": {
@@ -4037,7 +4037,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeFixes.ts",
                   "index": 339
                 },
                 "region": {
@@ -4061,7 +4061,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeFixes.ts",
                   "index": 339
                 },
                 "region": {
@@ -4085,7 +4085,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeFixes.ts",
                   "index": 339
                 },
                 "region": {
@@ -4109,7 +4109,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeFixes.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeFixes.ts",
                   "index": 339
                 },
                 "region": {
@@ -4133,7 +4133,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeSnippet.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeSnippet.ts",
                   "index": 340
                 },
                 "region": {
@@ -4157,7 +4157,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/ext/juice-shop/routes/vulnCodeSnippet.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/vulnCodeSnippet.ts",
                   "index": 340
                 },
                 "region": {
@@ -4185,7 +4185,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts",
                       "index": 184
                     },
                     "region": {
@@ -4208,7 +4208,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/payment-method/payment-method.component.spec.ts",
                       "index": 184
                     },
                     "region": {
@@ -4231,7 +4231,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/frontend/src/app/payment-method/payment-method.component.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/frontend/src/app/payment-method/payment-method.component.ts",
                       "index": 185
                     },
                     "region": {
@@ -4254,7 +4254,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/routes/basket.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basket.ts",
                       "index": 287
                     },
                     "region": {
@@ -4277,7 +4277,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                       "index": 288
                     },
                     "region": {
@@ -4300,7 +4300,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                       "index": 288
                     },
                     "region": {
@@ -4323,7 +4323,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/routes/basketItems.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/basketItems.ts",
                       "index": 288
                     },
                     "region": {
@@ -4346,7 +4346,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/routes/captcha.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/captcha.ts",
                       "index": 289
                     },
                     "region": {
@@ -4369,7 +4369,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/routes/order.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/order.ts",
                       "index": 314
                     },
                     "region": {
@@ -4392,7 +4392,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/routes/userProfile.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/userProfile.ts",
                       "index": 336
                     },
                     "region": {
@@ -4415,7 +4415,7 @@
                 {
                   "physicalLocation": {
                     "artifactLocation": {
-                      "uri": "file:///home/claude/ext/juice-shop/routes/verify.ts",
+                      "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/juice-shop/routes/verify.ts",
                       "index": 337
                     },
                     "region": {

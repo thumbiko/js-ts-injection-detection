@@ -34,7 +34,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "../ext/juice-shop/routes/login.ts"
+                  "uri": "../juice-shop/routes/login.ts"
                 },
                 "region": {
                   "startLine": 34
@@ -53,7 +53,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "../ext/juice-shop/routes/recycles.ts"
+                  "uri": "../juice-shop/routes/recycles.ts"
                 },
                 "region": {
                   "startLine": 17
@@ -72,7 +72,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "../ext/juice-shop/routes/search.ts"
+                  "uri": "../juice-shop/routes/search.ts"
                 },
                 "region": {
                   "startLine": 23
@@ -91,7 +91,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "../ext/juice-shop/routes/userProfile.ts"
+                  "uri": "../juice-shop/routes/userProfile.ts"
                 },
                 "region": {
                   "startLine": 101
@@ -110,7 +110,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "../ext/juice-shop/frontend/src/app/search-result/search-result.component.ts"
+                  "uri": "../juice-shop/frontend/src/app/search-result/search-result.component.ts"
                 },
                 "region": {
                   "startLine": 146
@@ -129,7 +129,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "../ext/juice-shop/frontend/src/app/track-result/track-result.component.ts"
+                  "uri": "../juice-shop/frontend/src/app/track-result/track-result.component.ts"
                 },
                 "region": {
                   "startLine": 49

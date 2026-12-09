@@ -35,132 +35,132 @@
       "artifacts": [
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_constant_concat.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/sqli_constant_concat.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_param_array.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/sqli_param_array.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_parameterised.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/sqli_parameterised.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_parseint.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/sqli_parseint.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/sqli_tainted_console.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/sqli_tainted_console.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_async_static.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_async_static.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_dompurify.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_dompurify.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_jsx_static.tsx"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_jsx_static.tsx"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_literal_innerhtml.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_literal_innerhtml.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_local_fn_literal.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_local_fn_literal.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_textcontent.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_textcontent.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_then_callback_textcontent.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_then_callback_textcontent.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_then_textcontent.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_then_textcontent.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_unrelated_taint.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_unrelated_taint.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_await_concat.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/sqli_await_concat.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_local_helper.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/sqli_local_helper.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_sync_concat.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/sqli_sync_concat.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_template_literal.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/sqli_template_literal.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/sqli_then_callback.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/sqli_then_callback.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_await_helper.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_await_helper.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_document_write.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_document_write.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_jsx_component.tsx"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_jsx_component.tsx"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_local_function.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_local_function.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_sync_direct.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_sync_direct.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_sync_template.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_sync_template.ts"
           }
         },
         {
           "location": {
-            "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_then_callback.ts"
+            "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_then_callback.ts"
           }
         }
       ],
@@ -174,7 +174,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_async_static.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_async_static.ts",
                   "index": 5
                 },
                 "region": {
@@ -198,7 +198,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_dompurify.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_dompurify.ts",
                   "index": 6
                 },
                 "region": {
@@ -222,7 +222,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_local_fn_literal.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_local_fn_literal.ts",
                   "index": 9
                 },
                 "region": {
@@ -246,7 +246,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/safe/xss_unrelated_taint.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/safe/xss_unrelated_taint.ts",
                   "index": 13
                 },
                 "region": {
@@ -270,7 +270,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_await_helper.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_await_helper.ts",
                   "index": 19
                 },
                 "region": {
@@ -294,7 +294,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_document_write.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_document_write.ts",
                   "index": 20
                 },
                 "region": {
@@ -318,7 +318,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_local_function.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_local_function.ts",
                   "index": 22
                 },
                 "region": {
@@ -342,7 +342,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_sync_direct.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_sync_direct.ts",
                   "index": 23
                 },
                 "region": {
@@ -366,7 +366,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_sync_template.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_sync_template.ts",
                   "index": 24
                 },
                 "region": {
@@ -390,7 +390,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "file:///home/claude/js-ts-injection-detection/corpus/vulnerable/xss_then_callback.ts",
+                  "uri": "file:///C:/Users/bikon/Downloads/artefact/js-ts-injection-detection/js-ts-injection-detection/corpus/vulnerable/xss_then_callback.ts",
                   "index": 25
                 },
                 "region": {

@@ -34,7 +34,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "../ext/juice-shop/routes/login.ts"
+                  "uri": "../juice-shop/routes/login.ts"
                 },
                 "region": {
                   "startLine": 34
@@ -53,7 +53,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "../ext/juice-shop/routes/search.ts"
+                  "uri": "../juice-shop/routes/search.ts"
                 },
                 "region": {
                   "startLine": 23
